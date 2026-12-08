@@ -258,7 +258,7 @@ const About = () => {
                     }}>
                         <div className="text-center">
                             <img loading="lazy" decoding="async"
-                                src="/images/dugbatey-hoese-teye.jpg"
+                                src="/images/dugbatey-hoese-teye-portrait.jpg"
                                 alt="Dugbatey Hoese Teye - Managing Director"
                                 style={{
                                     width: '240px',

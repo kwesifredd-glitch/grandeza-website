@@ -1,6 +1,6 @@
 import AntigravityShapes from '../components/AntigravityShapes';
 import { Link } from 'react-router-dom';
-import { ArrowRight, CheckCircle, Building2, Route, DraftingCompass, ClipboardList, HardHat, Handshake } from 'lucide-react';
+import { ArrowRight, CheckCircle, Building2, Route, DraftingCompass, ClipboardList, HardHat, Handshake, Download, FileText } from 'lucide-react';
 import { useRef } from 'react';
 import useSEO from '../hooks/useSEO';
 import useCardMotion from '../hooks/useCardMotion';
@@ -109,6 +109,28 @@ const Services = () => {
                                 </div>
                             </article>
                         ))}
+                    </div>
+                </div>
+            </section>
+
+            {/* Corporate profile download */}
+            <section className="profile-section">
+                <div className="container">
+                    <div className="profile-card">
+                        <a className="profile-cover" href="/downloads/Grandeza-Corporate-Profile.pdf" target="_blank" rel="noopener" aria-label="Open the Grandeza corporate profile (PDF)">
+                            <img src="/images/corporate-profile-cover.jpg" alt="Cover of the Grandeza Construction corporate profile" loading="lazy" decoding="async" />
+                        </a>
+                        <div className="profile-text">
+                            <span className="section-subtitle">Corporate Profile</span>
+                            <h2 className="heading-lg">Everything about us, in one document</h2>
+                            <p>Our mission, company background, management and key personnel, plant and equipment, completed projects, health and safety policy and quality assurance.</p>
+                            <div className="profile-actions">
+                                <a className="btn btn-primary profile-download" href="/downloads/Grandeza-Corporate-Profile.pdf" download="Grandeza-Construction-Corporate-Profile.pdf">
+                                    <Download size={18} aria-hidden="true" /> Download profile
+                                </a>
+                                <span className="profile-meta"><FileText size={16} aria-hidden="true" /> PDF, 68 pages, 16 MB</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </section>
