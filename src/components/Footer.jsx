@@ -1,17 +1,24 @@
 import { Link } from 'react-router-dom';
 import { Linkedin, Facebook, Instagram, Twitter, ArrowUp } from 'lucide-react';
 import { useState, useEffect } from 'react';
+import { sendForm } from '../utils/sendForm';
 
 const Footer = () => {
     const [email, setEmail] = useState('');
-    const [subscribed, setSubscribed] = useState(false);
+    // idle | sending | sent | error
+    const [subStatus, setSubStatus] = useState('idle');
 
-    const handleSubscribe = (e) => {
+    const handleSubscribe = async (e) => {
         e.preventDefault();
-        if (email && email.trim()) {
-            setSubscribed(true);
+        const address = email.trim();
+        if (!address) return;
+        setSubStatus('sending');
+        try {
+            await sendForm('New newsletter subscriber', { 'Subscriber email': address }, address);
+            setSubStatus('sent');
             setEmail('');
-            setTimeout(() => setSubscribed(false), 4000);
+        } catch {
+            setSubStatus('error');
         }
     };
 
@@ -346,11 +353,16 @@ const Footer = () => {
                                     e.target.style.color = 'var(--primary-color)';
                                 }}
                             >
-                                Subscribe
+                                {subStatus === 'sending' ? 'Sending…' : 'Subscribe'}
                             </button>
-                            {subscribed && (
-                                <p style={{ color: '#4caf50', fontSize: '0.875rem', marginTop: '10px', textAlign: 'center' }}>
+                            {subStatus === 'sent' && (
+                                <p role="status" style={{ color: '#4caf50', fontSize: '0.875rem', marginTop: '10px', textAlign: 'center' }}>
                                     Thank you for subscribing!
+                                </p>
+                            )}
+                            {subStatus === 'error' && (
+                                <p role="alert" style={{ color: '#ff8a65', fontSize: '0.875rem', marginTop: '10px', textAlign: 'center' }}>
+                                    That didn't go through. Please try again.
                                 </p>
                             )}
                         </form>

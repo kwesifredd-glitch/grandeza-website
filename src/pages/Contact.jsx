@@ -2,6 +2,7 @@ import AntigravityShapes from '../components/AntigravityShapes';
 import { Linkedin, Facebook, Instagram, CheckCircle } from 'lucide-react';
 import useSEO from '../hooks/useSEO';
 import { useState } from 'react';
+import { sendForm, FORM_INBOX } from '../utils/sendForm';
 
 const Contact = () => {
     useSEO({
@@ -20,20 +21,42 @@ const Contact = () => {
         projectType: '',
         details: ''
     });
-    const [status, setStatus] = useState({ submitted: false, message: '' });
+    // idle | sending | sent | error
+    const [status, setStatus] = useState('idle');
+    const [honey, setHoney] = useState('');
 
-    const handleSubmit = (e) => {
+    const projectTypes = {
+        building: 'Building Construction',
+        civil: 'Civil Engineering',
+        consultancy: 'Consultancy',
+        other: 'Other',
+    };
+
+    const handleSubmit = async (e) => {
         e.preventDefault();
         if (!formData.name.trim() || !formData.email.trim() || !formData.details.trim()) {
             return;
         }
-        // Securely handle submission state
-        setStatus({
-            submitted: true,
-            message: 'Thank you! Your message has been sent successfully. We will get back to you shortly.'
-        });
-        setFormData({ name: '', email: '', phone: '', company: '', projectType: '', details: '' });
-        setTimeout(() => setStatus({ submitted: false, message: '' }), 6000);
+        if (honey) return; // spam bots fill the hidden field
+        setStatus('sending');
+        try {
+            await sendForm(
+                `New website enquiry from ${formData.name.trim()}`,
+                {
+                    Name: formData.name.trim(),
+                    Email: formData.email.trim(),
+                    Phone: formData.phone.trim() || '-',
+                    Company: formData.company.trim() || '-',
+                    'Project type': projectTypes[formData.projectType] || '-',
+                    'Project details': formData.details.trim(),
+                },
+                formData.email.trim()
+            );
+            setStatus('sent');
+            setFormData({ name: '', email: '', phone: '', company: '', projectType: '', details: '' });
+        } catch {
+            setStatus('error');
+        }
     };
 
     return (
@@ -93,22 +116,19 @@ const Contact = () => {
 
                         <div className="contact-form">
                             <h3 className="heading-md" style={{ marginBottom: '30px' }}>Send a Message</h3>
-                            {status.submitted ? (
-                                <div style={{
-                                    padding: '20px',
-                                    backgroundColor: '#e8f5e9',
-                                    color: '#2e7d32',
-                                    borderRadius: '8px',
-                                    display: 'flex',
-                                    alignItems: 'center',
-                                    gap: '12px',
-                                    marginBottom: '20px'
-                                }}>
-                                    <CheckCircle size={24} />
-                                    <span>{status.message}</span>
+                            {status === 'sent' && (
+                                <div className="form-notice form-notice--ok" role="status">
+                                    <CheckCircle size={24} aria-hidden="true" />
+                                    <span>Thank you, your message has been sent. We will get back to you shortly.</span>
                                 </div>
-                            ) : null}
+                            )}
+                            {status === 'error' && (
+                                <div className="form-notice form-notice--error" role="alert">
+                                    <span>Your message could not be sent. Please try again, or email <a href={`mailto:${FORM_INBOX}`}>{FORM_INBOX}</a> or call <a href="tel:+233249723920">+233 24 972 3920</a>.</span>
+                                </div>
+                            )}
                             <form onSubmit={handleSubmit}>
+                                <input type="text" name="_honey" className="form-honey" tabIndex={-1} autoComplete="off" aria-hidden="true" value={honey} onChange={(e) => setHoney(e.target.value)} />
                                 <div className="form-group">
                                     <input
                                         type="text"
@@ -169,7 +189,9 @@ const Contact = () => {
                                         required
                                     ></textarea>
                                 </div>
-                                <button type="submit" className="btn btn-primary" style={{ width: '100%' }}>Send Message</button>
+                                <button type="submit" className="btn btn-primary" style={{ width: '100%' }} disabled={status === 'sending'}>
+                                    {status === 'sending' ? 'Sending…' : 'Send Message'}
+                                </button>
                             </form>
                         </div>
                     </div>
