@@ -9,6 +9,7 @@ const CustomCursor = () => {
         const cursorOutline = outlineRef.current;
 
         const moveCursor = (e) => {
+            document.body.classList.add('cursor-active');
             const posX = e.clientX;
             const posY = e.clientY;
 
@@ -26,6 +27,8 @@ const CustomCursor = () => {
         };
 
         window.addEventListener('mousemove', moveCursor);
+        const hideCursor = () => document.body.classList.remove('cursor-active');
+        document.documentElement.addEventListener('mouseleave', hideCursor);
 
         // Hover effects
         const handleMouseEnter = () => {
@@ -53,6 +56,7 @@ const CustomCursor = () => {
         // Cleanup
         return () => {
             window.removeEventListener('mousemove', moveCursor);
+            document.documentElement.removeEventListener('mouseleave', hideCursor);
             interactables.forEach(el => {
                 el.removeEventListener('mouseenter', handleMouseEnter);
                 el.removeEventListener('mouseleave', handleMouseLeave);

@@ -47,20 +47,14 @@ const ProjectDetail = () => {
                 <div className="container">
                     <div className="hero-content" style={{ maxWidth: '900px' }}>
                         <button
+                            type="button"
                             onClick={() => navigate('/projects')}
-                            className="btn btn-outline"
-                            style={{
-                                marginBottom: '30px',
-                                display: 'inline-flex',
-                                alignItems: 'center',
-                                gap: '10px',
-                                padding: '12px 30px'
-                            }}
+                            className="project-back"
                         >
-                            <ArrowLeft size={20} />
+                            <ArrowLeft size={18} aria-hidden="true" />
                             Back to Projects
                         </button>
-                        <span className="section-subtitle" style={{ color: 'var(--primary-color)' }}>
+                        <span className="section-subtitle" style={{ color: 'var(--primary-color)', display: 'block' }}>
                             {project.category.toUpperCase()}
                         </span>
                         <h1 className="heading-xl project-hero-title">{project.title}</h1>

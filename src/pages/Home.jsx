@@ -295,7 +295,9 @@ const Home = () => {
                                 <div className="project-overlay">
                                     <span className="project-cat">{project.category}</span>
                                     <h3 className="project-title">{project.title}</h3>
-                                    <p style={{ color: 'rgba(255,255,255,0.8)', fontSize: '0.938rem', marginTop: '10px' }}>{project.shortDescription}</p>
+                                    <div className="project-more">
+                                        <div><p className="project-desc">{project.shortDescription}</p></div>
+                                    </div>
                                 </div>
                             </Link>
                         ))}

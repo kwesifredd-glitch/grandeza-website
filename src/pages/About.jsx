@@ -2,6 +2,7 @@ import AntigravityShapes from '../components/AntigravityShapes';
 import { Link } from 'react-router-dom';
 import { CheckCircle } from 'lucide-react';
 import useSEO from '../hooks/useSEO';
+import FilmPlayer from '../components/FilmPlayer';
 
 const About = () => {
     useSEO({
@@ -60,6 +61,23 @@ const About = () => {
                             />
                         </div>
                     </div>
+                </div>
+            </section>
+
+            {/* Brand Film */}
+            <section className="section-padding film-section">
+                <div className="container">
+                    <div className="film-heading">
+                        <span className="section-subtitle">Our Story</span>
+                        <h2 className="heading-lg">Watch how we build</h2>
+                        <p>From first consultation to final handover, see the people and projects behind Grandeza.</p>
+                    </div>
+                    <FilmPlayer
+                        src="/videos/grandeza-film.mp4"
+                        poster="/images/grandeza-film-poster.jpg"
+                        title="the Grandeza Construction film"
+                        duration="1:29"
+                    />
                 </div>
             </section>
 

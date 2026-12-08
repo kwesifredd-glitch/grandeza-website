@@ -1,6 +1,7 @@
 import AntigravityShapes from '../components/AntigravityShapes';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { MapPin, Calendar } from 'lucide-react';
 import { projectsData } from '../data/projectsData';
 import useSEO from '../hooks/useSEO';
 
@@ -44,43 +45,14 @@ const Projects = () => {
             <section className="section-padding">
                 <div className="container">
                     {/* Filter Buttons */}
-                    <div style={{
-                        display: 'flex',
-                        gap: '15px',
-                        marginBottom: '60px',
-                        flexWrap: 'wrap',
-                        justifyContent: 'center'
-                    }}>
+                    <div className="project-filters" role="group" aria-label="Filter projects by type">
                         {categories.map(category => (
                             <button
                                 key={category}
+                                type="button"
                                 onClick={() => setFilter(category)}
-                                style={{
-                                    padding: '14px 32px',
-                                    border: '2px solid',
-                                    borderColor: filter === category ? 'var(--primary-color)' : 'var(--border-color)',
-                                    backgroundColor: filter === category ? 'var(--primary-color)' : 'transparent',
-                                    color: filter === category ? 'var(--white)' : 'var(--text-color)',
-                                    fontSize: '0.875rem',
-                                    fontWeight: 600,
-                                    textTransform: 'uppercase',
-                                    letterSpacing: '1px',
-                                    cursor: 'pointer',
-                                    transition: 'var(--transition)',
-                                    borderRadius: '0'
-                                }}
-                                onMouseEnter={(e) => {
-                                    if (filter !== category) {
-                                        e.target.style.borderColor = 'var(--primary-color)';
-                                        e.target.style.color = 'var(--primary-color)';
-                                    }
-                                }}
-                                onMouseLeave={(e) => {
-                                    if (filter !== category) {
-                                        e.target.style.borderColor = 'var(--border-color)';
-                                        e.target.style.color = 'var(--text-color)';
-                                    }
-                                }}
+                                className={`project-filter${filter === category ? ' is-active' : ''}`}
+                                aria-pressed={filter === category}
                             >
                                 {category}
                             </button>
@@ -99,22 +71,14 @@ const Projects = () => {
                                 <div className="project-overlay">
                                     <span className="project-cat">{project.category}</span>
                                     <h3 className="project-title">{project.title}</h3>
-                                    <p style={{
-                                        color: 'rgba(255,255,255,0.8)',
-                                        fontSize: '0.938rem',
-                                        marginTop: '10px',
-                                        marginBottom: '15px'
-                                    }}>
-                                        {project.shortDescription}
-                                    </p>
-                                    <div style={{
-                                        display: 'flex',
-                                        gap: '20px',
-                                        fontSize: '0.875rem',
-                                        color: 'rgba(255,255,255,0.7)'
-                                    }}>
-                                        <div>📍 {project.location}</div>
-                                        <div>📅 {project.year}</div>
+                                    <div className="project-more">
+                                        <div>
+                                            <p className="project-desc">{project.shortDescription}</p>
+                                            <div className="project-meta">
+                                                <span><MapPin size={15} aria-hidden="true" />{project.location}</span>
+                                                <span><Calendar size={15} aria-hidden="true" />{project.year}</span>
+                                            </div>
+                                        </div>
                                     </div>
                                 </div>
                             </Link>

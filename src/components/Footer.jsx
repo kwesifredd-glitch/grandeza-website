@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Linkedin, Facebook, Instagram, Twitter, ArrowUp } from 'lucide-react';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 
 const Footer = () => {
     const [email, setEmail] = useState('');
@@ -14,6 +14,14 @@ const Footer = () => {
             setTimeout(() => setSubscribed(false), 4000);
         }
     };
+
+    const [showTop, setShowTop] = useState(false);
+    useEffect(() => {
+        const onScroll = () => setShowTop(window.scrollY > 600);
+        onScroll();
+        window.addEventListener('scroll', onScroll, { passive: true });
+        return () => window.removeEventListener('scroll', onScroll);
+    }, []);
 
     const scrollToTop = () => {
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -303,7 +311,7 @@ const Footer = () => {
                                     padding: '16px 20px',
                                     backgroundColor: '#2a2a2a',
                                     border: '1px solid #3a3a3a',
-                                    borderRadius: '50px',
+                                    borderRadius: '0',
                                     color: 'var(--white)',
                                     fontSize: '0.938rem',
                                     marginBottom: '15px',
@@ -320,7 +328,7 @@ const Footer = () => {
                                     padding: '16px 20px',
                                     backgroundColor: 'transparent',
                                     border: '2px solid var(--primary-color)',
-                                    borderRadius: '50px',
+                                    borderRadius: '0',
                                     color: 'var(--primary-color)',
                                     fontSize: '0.938rem',
                                     fontWeight: 600,
@@ -338,7 +346,7 @@ const Footer = () => {
                                     e.target.style.color = 'var(--primary-color)';
                                 }}
                             >
-                                Subscribe!
+                                Subscribe
                             </button>
                             {subscribed && (
                                 <p style={{ color: '#4caf50', fontSize: '0.875rem', marginTop: '10px', textAlign: 'center' }}>
@@ -399,33 +407,11 @@ const Footer = () => {
 
             {/* Scroll to Top Button */}
             <button
+                type="button"
                 onClick={scrollToTop}
-                style={{
-                    position: 'fixed',
-                    bottom: '30px',
-                    right: '30px',
-                    width: '50px',
-                    height: '50px',
-                    borderRadius: '50%',
-                    backgroundColor: 'var(--primary-color)',
-                    border: 'none',
-                    color: 'var(--white)',
-                    cursor: 'pointer',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    boxShadow: '0 4px 12px rgba(220, 111, 61, 0.4)',
-                    transition: 'var(--transition)',
-                    zIndex: 999
-                }}
-                onMouseEnter={(e) => {
-                    e.target.style.transform = 'translateY(-5px)';
-                    e.target.style.boxShadow = '0 6px 20px rgba(220, 111, 61, 0.5)';
-                }}
-                onMouseLeave={(e) => {
-                    e.target.style.transform = 'translateY(0)';
-                    e.target.style.boxShadow = '0 4px 12px rgba(220, 111, 61, 0.4)';
-                }}
+                className={`back-to-top${showTop ? ' is-shown' : ''}`}
+                aria-label="Back to top"
+                tabIndex={showTop ? 0 : -1}
             >
                 <ArrowUp size={24} />
             </button>
