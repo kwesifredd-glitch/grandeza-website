@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { CheckCircle } from 'lucide-react';
 import useSEO from '../hooks/useSEO';
 import FilmPlayer from '../components/FilmPlayer';
+import PhotoSlideshow from '../components/PhotoSlideshow';
 
 const About = () => {
     useSEO({
@@ -54,10 +55,14 @@ const About = () => {
                             </div>
                         </div>
                         <div>
-                            <img loading="lazy" decoding="async"
-                                src="/images/high-angle-measuring-tools-desk-still-life.jpg"
-                                alt="Construction Planning"
-                                style={{ width: '100%', height: '550px', objectFit: 'cover' }}
+                            <PhotoSlideshow
+                                label="How Grandeza delivers a project"
+                                slides={[
+                                    { src: '/images/high-angle-measuring-tools-desk-still-life.jpg', alt: 'Hard hat, level, tape measure and building plans on a desk', caption: 'Plan' },
+                                    { src: '/images/grandeza-engineers-team.jpg', alt: 'Two engineers reviewing drawings on site', caption: 'Engineer' },
+                                    { src: '/images/projects/babs-apartment/BABS Apartment 1.jpeg', alt: 'Aerial view of BABS Apartment under construction', caption: 'Build' },
+                                    { src: '/images/projects/akweteyman/akweteyman-7.jpg', alt: 'Finished interior of the Akweteyman Central Mosque', caption: 'Deliver' },
+                                ]}
                             />
                         </div>
                     </div>

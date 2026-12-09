@@ -1,13 +1,12 @@
-import { useParams, Link, useNavigate } from 'react-router-dom';
+import { useParams, Link } from 'react-router-dom';
 import { useState } from 'react';
-import { ArrowLeft, MapPin, Calendar, Clock, CheckCircle } from 'lucide-react';
+import { MapPin, Calendar, Clock, CheckCircle, ChevronRight } from 'lucide-react';
 import { getProjectById } from '../data/projectsData';
 import AntigravityShapes from '../components/AntigravityShapes';
 import useSEO from '../hooks/useSEO';
 
 const ProjectDetail = () => {
     const { id } = useParams();
-    const navigate = useNavigate();
     const project = getProjectById(id);
     const [selectedImage, setSelectedImage] = useState(0);
 
@@ -46,14 +45,24 @@ const ProjectDetail = () => {
                 <AntigravityShapes />
                 <div className="container">
                     <div className="hero-content" style={{ maxWidth: '900px' }}>
-                        <button
-                            type="button"
-                            onClick={() => navigate('/projects')}
-                            className="project-back"
-                        >
-                            <ArrowLeft size={18} aria-hidden="true" />
-                            Back to Projects
-                        </button>
+                        <nav className="breadcrumb" aria-label="Breadcrumb">
+                            <ol>
+                                <li><Link to="/">Home</Link></li>
+                                <li aria-hidden="true" className="breadcrumb-sep"><ChevronRight size={14} /></li>
+                                <li><Link to="/projects">Projects</Link></li>
+                                <li aria-hidden="true" className="breadcrumb-sep"><ChevronRight size={14} /></li>
+                                <li aria-current="page" className="breadcrumb-current">{project.title}</li>
+                            </ol>
+                        </nav>
+                        <script type="application/ld+json">{JSON.stringify({
+                            '@context': 'https://schema.org',
+                            '@type': 'BreadcrumbList',
+                            itemListElement: [
+                                { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.grandezaconstr.com/' },
+                                { '@type': 'ListItem', position: 2, name: 'Projects', item: 'https://www.grandezaconstr.com/projects' },
+                                { '@type': 'ListItem', position: 3, name: project.title, item: `https://www.grandezaconstr.com/projects/${id}` },
+                            ],
+                        })}</script>
                         <span className="section-subtitle" style={{ color: 'var(--primary-color)', display: 'block' }}>
                             {project.category.toUpperCase()}
                         </span>

@@ -4,6 +4,7 @@ import { ArrowRight, CheckCircle } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import { projectsData } from '../data/projectsData';
 import useSEO from '../hooks/useSEO';
+import PhotoSlideshow from '../components/PhotoSlideshow';
 
 const slides = [
     '/images/Home-banner.jpg',
@@ -166,10 +167,16 @@ const Home = () => {
                 <div className="container">
                     <div className="about-grid">
                         <div>
-                            <img loading="lazy" decoding="async"
-                                src="/images/grandeza-team-site.jpg"
-                                alt="Construction Team at Work"
-                                style={{ width: '100%', height: '550px', objectFit: 'cover' }}
+                            <PhotoSlideshow
+                                label="Grandeza teams at work"
+                                slides={[
+                                    { src: '/images/grandeza-team-site.jpg', alt: 'Construction team at work on site' },
+                                    { src: '/images/home-slides/site-engineers-tablet.jpg', alt: 'Two site engineers reviewing plans on a tablet' },
+                                    { src: '/images/home-slides/rebar-crew-sunset.jpg', alt: 'Crew cutting and fixing reinforcement steel on a deck' },
+                                    { src: '/images/home-slides/engineers-aerial.jpg', alt: 'Engineers reviewing drawings and a laptop on site, seen from above' },
+                                    { src: '/images/home-slides/crane-silhouette.jpg', alt: 'Workers guiding a concrete bucket from a crane at sunset' },
+                                    { src: '/images/home-slides/handshake-hardhat.jpg', alt: 'Client and contractor shaking hands over plans and a hard hat' },
+                                ]}
                             />
                         </div>
                         <div className="about-text">

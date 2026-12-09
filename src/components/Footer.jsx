@@ -1,27 +1,8 @@
 import { Link } from 'react-router-dom';
 import { Linkedin, Facebook, Instagram, Twitter, ArrowUp } from 'lucide-react';
 import { useState, useEffect } from 'react';
-import { sendForm } from '../utils/sendForm';
 
 const Footer = () => {
-    const [email, setEmail] = useState('');
-    // idle | sending | sent | error
-    const [subStatus, setSubStatus] = useState('idle');
-
-    const handleSubscribe = async (e) => {
-        e.preventDefault();
-        const address = email.trim();
-        if (!address) return;
-        setSubStatus('sending');
-        try {
-            await sendForm('New newsletter subscriber', { 'Subscriber email': address }, address);
-            setSubStatus('sent');
-            setEmail('');
-        } catch {
-            setSubStatus('error');
-        }
-    };
-
     const [showTop, setShowTop] = useState(false);
     useEffect(() => {
         const onScroll = () => setShowTop(window.scrollY > 600);
@@ -298,75 +279,6 @@ const Footer = () => {
                         </ul>
                     </div>
 
-                    {/* Column 4: Newsletter */}
-                    <div>
-                        <h4 style={{
-                            color: 'var(--white)',
-                            marginBottom: '30px',
-                            fontSize: '1.125rem',
-                            fontWeight: 700
-                        }}>Newsletter</h4>
-                        <form onSubmit={handleSubscribe} style={{ marginTop: '25px' }}>
-                            <input
-                                type="email"
-                                placeholder="Enter Your Email"
-                                value={email}
-                                onChange={(e) => setEmail(e.target.value)}
-                                required
-                                style={{
-                                    width: '100%',
-                                    padding: '16px 20px',
-                                    backgroundColor: '#2a2a2a',
-                                    border: '1px solid #3a3a3a',
-                                    borderRadius: '0',
-                                    color: 'var(--white)',
-                                    fontSize: '0.938rem',
-                                    marginBottom: '15px',
-                                    outline: 'none',
-                                    transition: 'var(--transition)'
-                                }}
-                                onFocus={(e) => e.target.style.borderColor = 'var(--primary-color)'}
-                                onBlur={(e) => e.target.style.borderColor = '#3a3a3a'}
-                            />
-                            <button
-                                type="submit"
-                                style={{
-                                    width: '100%',
-                                    padding: '16px 20px',
-                                    backgroundColor: 'transparent',
-                                    border: '2px solid var(--primary-color)',
-                                    borderRadius: '0',
-                                    color: 'var(--primary-color)',
-                                    fontSize: '0.938rem',
-                                    fontWeight: 600,
-                                    cursor: 'pointer',
-                                    transition: 'var(--transition)',
-                                    textTransform: 'uppercase',
-                                    letterSpacing: '1px'
-                                }}
-                                onMouseEnter={(e) => {
-                                    e.target.style.backgroundColor = 'var(--primary-color)';
-                                    e.target.style.color = 'var(--white)';
-                                }}
-                                onMouseLeave={(e) => {
-                                    e.target.style.backgroundColor = 'transparent';
-                                    e.target.style.color = 'var(--primary-color)';
-                                }}
-                            >
-                                {subStatus === 'sending' ? 'Sending…' : 'Subscribe'}
-                            </button>
-                            {subStatus === 'sent' && (
-                                <p role="status" style={{ color: '#4caf50', fontSize: '0.875rem', marginTop: '10px', textAlign: 'center' }}>
-                                    Thank you for subscribing!
-                                </p>
-                            )}
-                            {subStatus === 'error' && (
-                                <p role="alert" style={{ color: '#ff8a65', fontSize: '0.875rem', marginTop: '10px', textAlign: 'center' }}>
-                                    That didn't go through. Please try again.
-                                </p>
-                            )}
-                        </form>
-                    </div>
                 </div>
 
                 {/* Bottom Bar */}
