@@ -207,11 +207,11 @@ Architecturally, the project balances contemporary aesthetics with functional re
     {
         id: 'hohoe-health-centre',
         category: 'Healthcare',
-        title: 'Hohoe Adabraka Health Centre',
+        title: 'Hohoe Adabraka Health Centre - The Lordina Foundation',
         shortDescription: 'Modern community health facility serving Hohoe',
         location: 'Hohoe, Volta Region',
         year: '2024',
-        client: 'Ministry of Health',
+        client: 'The Lordina Foundation',
         duration: '11 months',
         mainImage: '/images/projects/hohoe-health/hohoe-1.jpg',
         gallery: [
@@ -222,7 +222,7 @@ Architecturally, the project balances contemporary aesthetics with functional re
             '/images/projects/hohoe-health/hohoe-5.jpg',
             '/images/projects/hohoe-health/hohoe-6.jpg',
         ],
-        description: `The Hohoe Adabraka Health Centre is a vital healthcare infrastructure project designed to bring quality medical services closer to the people of Hohoe. This modern facility includes outpatient departments, specialized clinics, and diagnostic services.
+        description: `Commissioned by The Lordina Foundation, the Hohoe Adabraka Health Centre is a vital healthcare infrastructure project designed to bring quality medical services closer to the people of Hohoe. This modern facility includes outpatient departments, specialized clinics, and diagnostic services.
 
 Built with a focus on hygiene, efficiency, and patient comfort, the health centre incorporates advanced medical layouts and durable materials suited for intensive healthcare use.`,
         scope: [
