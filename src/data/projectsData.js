@@ -334,8 +334,15 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
         year: '2024',
         client: 'Private Client',
         duration: '11 months',
-        mainImage: '/images/projects/nag-residence/Nag Residence 1.jpeg',
+        mainImage: '/images/projects/ma-apartments/ma-apartments-1.jpg',
         gallery: [
+            '/images/projects/ma-apartments/ma-apartments-1.jpg',
+            '/images/projects/ma-apartments/ma-apartments-2.jpg',
+            '/images/projects/ma-apartments/ma-apartments-3.jpg',
+            '/images/projects/ma-apartments/ma-apartments-4.jpg',
+            '/images/projects/ma-apartments/ma-apartments-5.jpg',
+            '/images/projects/ma-apartments/ma-apartments-6.jpg',
+            '/images/projects/ma-apartments/ma-apartments-7.jpg',
             '/images/projects/nag-residence/Nag Residence 1.jpeg',
             '/images/projects/nag-residence/Nag Residence 2.jpeg',
             '/images/projects/nag-residence/Nag Residence 3.jpeg',
@@ -600,31 +607,6 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
             'Reinforced concrete columns and beams',
             'Perimeter boundary wall',
             'Open grounds within the compound'
-        ],
-    },
-    {
-        id: 'ma-apartments',
-        category: 'Residential',
-        title: 'MA Apartments',
-        shortDescription: 'A multi-unit residential apartment development',
-        location: 'Ghana',
-        year: 'In progress',
-        mainImage: '/images/projects/ma-apartments/ma-apartments-1.jpg',
-        gallery: [
-            '/images/projects/ma-apartments/ma-apartments-1.jpg',
-            '/images/projects/ma-apartments/ma-apartments-2.jpg',
-            '/images/projects/ma-apartments/ma-apartments-3.jpg',
-            '/images/projects/ma-apartments/ma-apartments-4.jpg',
-            '/images/projects/ma-apartments/ma-apartments-5.jpg',
-            '/images/projects/ma-apartments/ma-apartments-6.jpg',
-            '/images/projects/ma-apartments/ma-apartments-7.jpg',
-        ],
-        description: 'MA Apartments is a multi-unit residential development rising on a corner plot in a growing neighbourhood. The blockwork structure is laid out as a series of apartment units over more than one floor. Construction is under way.',
-        scope: [
-            'Foundations and ground floor slab',
-            'Blockwork walls and partitions',
-            'Reinforced concrete columns, beams and floor slabs',
-            'Perimeter boundary wall'
         ],
     },
     {

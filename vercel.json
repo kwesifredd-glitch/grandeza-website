@@ -19,6 +19,11 @@
       "source": "/projects/luxury-farmhouse",
       "destination": "/projects",
       "permanent": true
+    },
+    {
+      "source": "/projects/ma-apartments",
+      "destination": "/projects/nag-apartments",
+      "permanent": true
     }
   ],
   "rewrites": [
