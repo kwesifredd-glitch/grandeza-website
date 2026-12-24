@@ -572,7 +572,109 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
         ],
         challenges: 'Coordinating logistics and delivering heavy construction materials to remote locations in the Oti Region.',
         outcome: 'A vital healthcare facility that has dramatically improved safe maternal delivery rates in the region.'
-    }
+    },
+    {
+        id: 'sekyere-afram-plains-community-centre',
+        category: 'Community',
+        title: 'Sekyere Afram Plains Community Centre',
+        shortDescription: 'A walled community centre with a multipurpose hall and open grounds',
+        location: 'Sekyere Afram Plains, Ashanti Region',
+        year: 'In progress',
+        mainImage: '/images/projects/sekyere-afram-plains-community-centre/sekyere-afram-plains-community-centre-1.jpg',
+        gallery: [
+            '/images/projects/sekyere-afram-plains-community-centre/sekyere-afram-plains-community-centre-1.jpg',
+            '/images/projects/sekyere-afram-plains-community-centre/sekyere-afram-plains-community-centre-2.jpg',
+            '/images/projects/sekyere-afram-plains-community-centre/sekyere-afram-plains-community-centre-3.jpg',
+            '/images/projects/sekyere-afram-plains-community-centre/sekyere-afram-plains-community-centre-4.jpg',
+            '/images/projects/sekyere-afram-plains-community-centre/sekyere-afram-plains-community-centre-5.jpg',
+            '/images/projects/sekyere-afram-plains-community-centre/sekyere-afram-plains-community-centre-6.jpg',
+            '/images/projects/sekyere-afram-plains-community-centre/sekyere-afram-plains-community-centre-7.jpg',
+            '/images/projects/sekyere-afram-plains-community-centre/sekyere-afram-plains-community-centre-8.jpg',
+            '/images/projects/sekyere-afram-plains-community-centre/sekyere-afram-plains-community-centre-9.jpg',
+            '/images/projects/sekyere-afram-plains-community-centre/sekyere-afram-plains-community-centre-10.jpg',
+        ],
+        description: 'A new community centre for Sekyere Afram Plains, set within a walled compound with a large open ground. The single-storey building combines a central multipurpose hall with a series of smaller rooms around it. Construction is under way.',
+        scope: [
+            'Site clearing and setting out',
+            'Foundations and blockwork walls',
+            'Reinforced concrete columns and beams',
+            'Perimeter boundary wall',
+            'Open grounds within the compound'
+        ],
+    },
+    {
+        id: 'ma-apartments',
+        category: 'Residential',
+        title: 'MA Apartments',
+        shortDescription: 'A multi-unit residential apartment development',
+        location: 'Ghana',
+        year: 'In progress',
+        mainImage: '/images/projects/ma-apartments/ma-apartments-1.jpg',
+        gallery: [
+            '/images/projects/ma-apartments/ma-apartments-1.jpg',
+            '/images/projects/ma-apartments/ma-apartments-2.jpg',
+            '/images/projects/ma-apartments/ma-apartments-3.jpg',
+            '/images/projects/ma-apartments/ma-apartments-4.jpg',
+            '/images/projects/ma-apartments/ma-apartments-5.jpg',
+            '/images/projects/ma-apartments/ma-apartments-6.jpg',
+            '/images/projects/ma-apartments/ma-apartments-7.jpg',
+        ],
+        description: 'MA Apartments is a multi-unit residential development rising on a corner plot in a growing neighbourhood. The blockwork structure is laid out as a series of apartment units over more than one floor. Construction is under way.',
+        scope: [
+            'Foundations and ground floor slab',
+            'Blockwork walls and partitions',
+            'Reinforced concrete columns, beams and floor slabs',
+            'Perimeter boundary wall'
+        ],
+    },
+    {
+        id: 'damongo-central-mosque',
+        category: 'Community',
+        title: 'Damongo Central Mosque',
+        shortDescription: 'A central mosque for the Damongo community',
+        location: 'Damongo, Savannah Region',
+        year: 'In progress',
+        mainImage: '/images/projects/damongo-central-mosque/damongo-central-mosque-1.jpg',
+        gallery: [
+            '/images/projects/damongo-central-mosque/damongo-central-mosque-1.jpg',
+            '/images/projects/damongo-central-mosque/damongo-central-mosque-2.jpg',
+            '/images/projects/damongo-central-mosque/damongo-central-mosque-3.jpg',
+            '/images/projects/damongo-central-mosque/damongo-central-mosque-4.jpg',
+            '/images/projects/damongo-central-mosque/damongo-central-mosque-5.jpg',
+            '/images/projects/damongo-central-mosque/damongo-central-mosque-6.jpg',
+        ],
+        description: 'A new central mosque for Damongo, built around an open central courtyard with arched openings along its walls. The reinforced concrete roof slab is in place over the prayer areas. Construction is under way.',
+        scope: [
+            'Foundations and blockwork walls',
+            'Arched openings and feature walls',
+            'Reinforced concrete columns and beams',
+            'Reinforced concrete roof slab'
+        ],
+    },
+    {
+        id: 'garden-pavilion',
+        category: 'Residential',
+        title: 'Garden Pavilion',
+        shortDescription: 'A pavilion structure set within a landscaped residential compound',
+        location: 'Ghana',
+        year: 'In progress',
+        mainImage: '/images/projects/garden-pavilion/garden-pavilion-1.jpg',
+        gallery: [
+            '/images/projects/garden-pavilion/garden-pavilion-1.jpg',
+            '/images/projects/garden-pavilion/garden-pavilion-2.jpg',
+            '/images/projects/garden-pavilion/garden-pavilion-3.jpg',
+            '/images/projects/garden-pavilion/garden-pavilion-4.jpg',
+            '/images/projects/garden-pavilion/garden-pavilion-5.jpg',
+            '/images/projects/garden-pavilion/garden-pavilion-6.jpg',
+        ],
+        description: 'The Garden Pavilion is a single-storey structure within a walled residential compound, with an open colonnade along its front. The reinforced concrete roof slab has been cast. Construction is under way.',
+        scope: [
+            'Foundations and blockwork walls',
+            'Reinforced concrete columns and colonnade',
+            'Reinforced concrete roof slab',
+            'Site works within the compound'
+        ],
+    },
 ];
 
 export const getProjectById = (id) => {

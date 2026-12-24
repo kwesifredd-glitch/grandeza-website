@@ -142,4 +142,24 @@
     <priority>0.7</priority>
   </url>
 
+  <url>
+    <loc>https://www.grandezaconstr.com/projects/sekyere-afram-plains-community-centre</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.grandezaconstr.com/projects/ma-apartments</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.grandezaconstr.com/projects/damongo-central-mosque</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.grandezaconstr.com/projects/garden-pavilion</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

@@ -102,6 +102,7 @@ const ProjectDetail = () => {
                             <p style={{ fontSize: '1.125rem', color: 'var(--secondary-color)', fontWeight: 600 }}>{project.year}</p>
                         </div>
 
+                        {project.duration && (
                         <div>
                             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '10px', marginBottom: '10px' }}>
                                 <Clock size={20} />
@@ -109,6 +110,7 @@ const ProjectDetail = () => {
                             </div>
                             <p style={{ fontSize: '1.125rem', color: 'var(--secondary-color)', fontWeight: 600 }}>{project.duration}</p>
                         </div>
+                        )}
                     </div>
                 </div>
             </section>
@@ -170,6 +172,7 @@ const ProjectDetail = () => {
                             </div>
 
                             {/* Scope of Work */}
+                            {project.scope?.length > 0 && (
                             <div style={{ marginBottom: '60px' }}>
                                 <h2 className="heading-lg" style={{ marginBottom: '25px' }}>Scope of Work</h2>
                                 <div className="project-scope-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '15px' }}>
@@ -188,8 +191,10 @@ const ProjectDetail = () => {
                                     ))}
                                 </div>
                             </div>
+                            )}
 
                             {/* Challenges & Solutions */}
+                            {project.challenges && (
                             <div style={{ marginBottom: '60px' }}>
                                 <h2 className="heading-lg" style={{ marginBottom: '25px' }}>Challenges & Solutions</h2>
                                 <div style={{
@@ -206,8 +211,10 @@ const ProjectDetail = () => {
                                     </p>
                                 </div>
                             </div>
+                            )}
 
                             {/* Project Outcome */}
+                            {project.outcome && (
                             <div>
                                 <h2 className="heading-lg" style={{ marginBottom: '25px' }}>Project Outcome</h2>
                                 <div style={{
@@ -225,6 +232,7 @@ const ProjectDetail = () => {
                                     </p>
                                 </div>
                             </div>
+                            )}
                         </div>
 
                         {/* Right Column - Project Details */}
@@ -243,6 +251,7 @@ const ProjectDetail = () => {
                                     Project Details
                                 </h3>
                                 <div style={{ display: 'flex', flexDirection: 'column', gap: '25px' }}>
+                                    {project.client && (
                                     <div>
                                         <p style={{
                                             fontSize: '0.875rem',
@@ -256,6 +265,7 @@ const ProjectDetail = () => {
                                         </p>
                                         <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,0.9)' }}>{project.client}</p>
                                     </div>
+                                    )}
                                     <div style={{ borderTop: '1px solid rgba(255,255,255,0.1)', paddingTop: '25px' }}>
                                         <p style={{
                                             fontSize: '0.875rem',
@@ -296,6 +306,7 @@ const ProjectDetail = () => {
                                         </p>
                                         <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,0.9)' }}>{project.year}</p>
                                     </div>
+                                    {project.duration && (
                                     <div style={{ borderTop: '1px solid rgba(255,255,255,0.1)', paddingTop: '25px' }}>
                                         <p style={{
                                             fontSize: '0.875rem',
@@ -309,6 +320,7 @@ const ProjectDetail = () => {
                                         </p>
                                         <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,0.9)' }}>{project.duration}</p>
                                     </div>
+                                    )}
                                 </div>
                             </div>
 
