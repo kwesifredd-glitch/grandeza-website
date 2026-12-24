@@ -74,14 +74,11 @@ Working with traditional architects and contemporary engineers, we created a str
         year: '2024',
         client: 'Private Client',
         duration: '12 months',
-        mainImage: '/images/projects/tp-residence/tp-1.jpg',
+        mainImage: '/images/projects/tp-residence/tp-5.jpg',
         gallery: [
-            '/images/projects/tp-residence/tp-1.jpg',
-            '/images/projects/tp-residence/tp-2.jpg',
             '/images/projects/tp-residence/tp-3.jpg',
             '/images/projects/tp-residence/tp-4.jpg',
             '/images/projects/tp-residence/tp-5.jpg',
-            '/images/projects/tp-residence/tp-6.jpg',
         ],
         description: `The TP Residence is a masterpiece of contemporary residential architecture, combining sleek minimalist aesthetics with high-end functional spaces. This private estate features expansive open-plan living areas, floor-to-ceiling glass walls, and premium finishes throughout.
 
