@@ -318,6 +318,9 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
             '/images/projects/prampram/WhatsApp Image 2026-07-07 at 09.42.35 (1).jpeg',
             '/images/projects/prampram/WhatsApp Image 2026-07-07 at 09.42.36.jpeg',
             '/images/projects/prampram/WhatsApp Image 2026-07-07 at 09.42.37 (1).jpeg',
+            '/images/projects/prampram/affordable-16-bed-foundations-1.jpg',
+            '/images/projects/prampram/affordable-16-bed-foundations-2.jpg',
+            '/images/projects/prampram/affordable-16-bed-foundations-3.jpg',
         ],
         description: 'This affordable 16-bed apartment block in Prampram provides modern, well-equipped living quarters, balancing comfort and durability with a cost-conscious build.',
         scope: [
