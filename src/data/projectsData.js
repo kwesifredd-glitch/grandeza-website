@@ -1,7 +1,7 @@
 export const projectsData = [
     {
         id: 'akweteyman-mosque',
-        category: 'Community',
+        category: 'Project',
         title: 'Akweteyman Central Mosque Expansion',
         shortDescription: 'A landmark community project serving thousands of worshippers',
         location: 'Akweteyman, Accra',
@@ -34,7 +34,7 @@ Our team worked closely with the community leaders to ensure that every aspect o
     },
     {
         id: 'damongo-palace',
-        category: 'Government',
+        category: 'Project',
         title: 'Damongo Palace Construction',
         shortDescription: 'Traditional architecture meets modern engineering excellence',
         location: 'Damongo, Savannah Region',
@@ -67,7 +67,7 @@ Working with traditional architects and contemporary engineers, we created a str
     },
     {
         id: 'corporate-office',
-        category: 'Residential',
+        category: 'Project',
         title: 'TP Residence',
         shortDescription: 'Contemporary luxury residential development',
         location: 'East Legon, Accra',
@@ -102,7 +102,7 @@ Designed for a seamless indoor-outdoor experience, the residence incorporates su
     },
     {
         id: 'highway-project',
-        category: 'Healthcare',
+        category: 'Project',
         title: 'Maternity Ward Atebubu - The Lordina Foundation',
         shortDescription: 'Modern maternal healthcare facility for the Atebubu community',
         location: 'Atebubu, Bono East Region',
@@ -136,7 +136,7 @@ The building incorporates specialized medical areas, including delivery rooms, r
 
     {
         id: 'shopping-mall',
-        category: 'Healthcare',
+        category: 'Project',
         title: '15 Bed Maternity Ward & Delivery Room - Bodom Nkoraza - The Lordina Foundation',
         shortDescription: 'Dedicated maternal health facility for Bodom Nkoraza',
         location: 'Bodom Nkoraza, Bono East Region',
@@ -170,7 +170,7 @@ The building features specialized zones for labor, delivery, and postnatal recov
     },
     {
         id: 'bridge-infrastructure',
-        category: 'Community',
+        category: 'Project',
         title: '10 Temples Assemblies of God Church',
         shortDescription: 'Modern religious complex for the Assemblies of God community',
         location: 'Accra, Ghana',
@@ -206,7 +206,7 @@ Architecturally, the project balances contemporary aesthetics with functional re
 
     {
         id: 'hohoe-health-centre',
-        category: 'Healthcare',
+        category: 'Project',
         title: 'Hohoe Adabraka Health Centre - The Lordina Foundation',
         shortDescription: 'Modern community health facility serving Hohoe',
         location: 'Hohoe, Volta Region',
@@ -240,7 +240,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
 
     {
         id: 'km-apartments',
-        category: 'Residential',
+        category: 'Project',
         title: 'KM Apartments',
         shortDescription: 'An elegant dual 5-bedroom luxury residential development',
         location: 'Trassaco Valley, Accra',
@@ -271,7 +271,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
     },
     {
         id: 'hy-residence',
-        category: 'Residential',
+        category: 'Project',
         title: 'HY Residence',
         shortDescription: 'A modern luxury residence in the heart of East Legon',
         location: 'East Legon, Accra',
@@ -299,7 +299,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
     },
     {
         id: 'affordable-16-bed-apartment',
-        category: 'Residential',
+        category: 'Project',
         title: 'Affordable 16 Bed Apartment',
         shortDescription: 'An affordable 16-bed apartment block in Prampram',
         location: 'Prampram, Greater Accra',
@@ -335,7 +335,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
     },
     {
         id: 'nag-apartments',
-        category: 'Residential',
+        category: 'Project',
         title: 'NAG Apartments',
         shortDescription: 'A premium bespoke apartment development',
         location: 'Accra, Ghana',
@@ -376,7 +376,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
     },
     {
         id: 'tp-academy',
-        category: 'Community',
+        category: 'Project',
         title: 'TP 5 Academy',
         shortDescription: 'Modern educational facility designed for next-generation learning',
         location: 'Accra, Ghana',
@@ -411,7 +411,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
     },
     {
         id: 'afro-bullion-office',
-        category: 'Commercial',
+        category: 'Project',
         title: 'Afro Bullion Mine Limited',
         shortDescription: 'A premium corporate headquarters for mining operations',
         location: 'Accra, Ghana',
@@ -439,7 +439,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
     },
     {
         id: 'tdc-affordable-housing',
-        category: 'Residential',
+        category: 'Project',
         title: 'TDC Affordable Housing',
         shortDescription: 'High-quality multi-family housing development',
         location: 'Tema, Greater Accra',
@@ -467,7 +467,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
     },
     {
         id: 'babs-apartment',
-        category: 'Residential',
+        category: 'Project',
         title: 'BABS Apartment',
         shortDescription: 'Modern high-density residential development',
         location: 'Accra, Ghana',
@@ -498,7 +498,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
     },
     {
         id: 'bungalow-renovation',
-        category: 'Residential',
+        category: 'Project',
         title: 'Bungalows Renovation Project',
         shortDescription: 'Comprehensive restoration and modern upgrade of residential bungalows',
         location: 'Accra, Ghana',
@@ -533,7 +533,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
     },
     {
         id: 'carport-terminal',
-        category: 'Civil',
+        category: 'Project',
         title: 'Car Port Terminal - Ghana Ports & Harbours Authority',
         shortDescription: 'Large-scale infrastructure terminal carport for port logistics',
         location: 'Tema Port, Tema',
@@ -560,7 +560,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
     },
     {
         id: 'lordina-oti',
-        category: 'Healthcare',
+        category: 'Project',
         title: 'Maternity Ward Oti - The Lordina Foundation',
         shortDescription: 'Modern maternal care ward for the Oti Region community',
         location: 'Oti Region, Ghana',
@@ -590,7 +590,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
     },
     {
         id: 'sekyere-afram-plains-community-centre',
-        category: 'Community',
+        category: 'Project',
         title: 'Sekyere Afram Plains Community Centre',
         shortDescription: 'A walled community centre with a multipurpose hall and open grounds',
         location: 'Sekyere Afram Plains, Ashanti Region',
@@ -619,7 +619,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
     },
     {
         id: 'damongo-central-mosque',
-        category: 'Community',
+        category: 'Project',
         title: 'Damongo Central Mosque',
         shortDescription: 'A central mosque for the Damongo community',
         location: 'Damongo, Savannah Region',
@@ -643,7 +643,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
     },
     {
         id: 'garden-pavilion',
-        category: 'Residential',
+        category: 'Project',
         title: 'Garden Pavilion',
         shortDescription: 'A pavilion structure set within a landscaped residential compound',
         location: 'Ghana',

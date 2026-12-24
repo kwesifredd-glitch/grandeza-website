@@ -279,19 +279,6 @@ const ProjectDetail = () => {
                                         </p>
                                         <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,0.9)' }}>{project.location}</p>
                                     </div>
-                                    <div style={{ borderTop: '1px solid rgba(255,255,255,0.1)', paddingTop: '25px' }}>
-                                        <p style={{
-                                            fontSize: '0.875rem',
-                                            color: 'var(--primary-color)',
-                                            marginBottom: '8px',
-                                            textTransform: 'uppercase',
-                                            letterSpacing: '1px',
-                                            fontWeight: 600
-                                        }}>
-                                            Category
-                                        </p>
-                                        <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,0.9)' }}>{project.category}</p>
-                                    </div>
 
                                     <div style={{ borderTop: '1px solid rgba(255,255,255,0.1)', paddingTop: '25px' }}>
                                         <p style={{
