@@ -1,5 +1,4 @@
 import AntigravityShapes from '../components/AntigravityShapes';
-import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { MapPin, Calendar } from 'lucide-react';
 import { projectsData } from '../data/projectsData';
@@ -13,14 +12,6 @@ const Projects = () => {
         keywords: 'construction projects Ghana, building portfolio Ghana, civil engineering projects, completed projects Accra',
         image: 'https://www.grandezaconstr.com/images/Home-banner.jpg',
     });
-
-    const [filter, setFilter] = useState('All');
-
-    const categories = ['All', 'Community', 'Government', 'Residential', 'Commercial', 'Civil', 'Healthcare'];
-
-    const filteredProjects = filter === 'All'
-        ? projectsData
-        : projectsData.filter(project => project.category === filter);
 
     return (
         <>
@@ -44,24 +35,9 @@ const Projects = () => {
             {/* Projects Section */}
             <section className="section-padding">
                 <div className="container">
-                    {/* Filter Buttons */}
-                    <div className="project-filters" role="group" aria-label="Filter projects by type">
-                        {categories.map(category => (
-                            <button
-                                key={category}
-                                type="button"
-                                onClick={() => setFilter(category)}
-                                className={`project-filter${filter === category ? ' is-active' : ''}`}
-                                aria-pressed={filter === category}
-                            >
-                                {category}
-                            </button>
-                        ))}
-                    </div>
-
                     {/* Projects Grid */}
                     <div className="projects-grid">
-                        {filteredProjects.map((project) => (
+                        {projectsData.map((project) => (
                             <Link
                                 key={project.id}
                                 to={`/projects/${project.id}`}
@@ -85,14 +61,6 @@ const Projects = () => {
                         ))}
                     </div>
 
-                    {/* No Results */}
-                    {filteredProjects.length === 0 && (
-                        <div style={{ textAlign: 'center', padding: '60px 0' }}>
-                            <h3 className="heading-md" style={{ color: 'var(--text-light)' }}>
-                                No projects found in this category
-                            </h3>
-                        </div>
-                    )}
                 </div>
             </section>
 
