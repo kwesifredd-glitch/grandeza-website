@@ -137,11 +137,11 @@ The building incorporates specialized medical areas, including delivery rooms, r
     {
         id: 'shopping-mall',
         category: 'Healthcare',
-        title: '15 Bed Maternity Ward & Delivery Room - Bodom Nkoraza',
+        title: '15 Bed Maternity Ward & Delivery Room - Bodom Nkoraza - The Lordina Foundation',
         shortDescription: 'Dedicated maternal health facility for Bodom Nkoraza',
         location: 'Bodom Nkoraza, Bono East Region',
         year: '2023',
-        client: 'Bono East Health Directorate',
+        client: 'The Lordina Foundation',
         duration: '7 months',
         mainImage: '/images/projects/maternity-ward-bodom/bodom-1.jpg',
         gallery: [
@@ -153,7 +153,7 @@ The building incorporates specialized medical areas, including delivery rooms, r
             '/images/projects/maternity-ward-bodom/bodom-6.jpg',
             '/images/projects/maternity-ward-bodom/bodom-7.jpg',
         ],
-        description: `This project involved the construction of a state-of-the-art 15-bed maternity ward and delivery room in Bodom Nkoraza. The facility was designed to meet the growing healthcare needs of the community and provide a safe and modern environment for maternal and neonatal care.
+        description: `Commissioned by The Lordina Foundation, this project involved the construction of a state-of-the-art 15-bed maternity ward and delivery room in Bodom Nkoraza. The facility was designed to meet the growing healthcare needs of the community and provide a safe and modern environment for maternal and neonatal care.
 
 The building features specialized zones for labor, delivery, and postnatal recovery, along with administrative and support spaces for medical staff, ensuring a comprehensive healthcare solution for local residents.`,
         scope: [
