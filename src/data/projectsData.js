@@ -134,11 +134,11 @@ Designed for a seamless indoor-outdoor experience, the residence incorporates su
     {
         id: 'highway-project',
         category: 'Healthcare',
-        title: 'Maternity Ward Atebubu - Lordina Foundation',
+        title: 'Maternity Ward Atebubu - The Lordina Foundation',
         shortDescription: 'Modern maternal healthcare facility for the Atebubu community',
         location: 'Atebubu, Bono East Region',
         year: '2023',
-        client: 'Lordina Foundation',
+        client: 'The Lordina Foundation',
         duration: '9 months',
         mainImage: '/images/projects/maternity-ward/maternity-1.jpg',
         gallery: [
@@ -149,7 +149,7 @@ Designed for a seamless indoor-outdoor experience, the residence incorporates su
             '/images/projects/maternity-ward/maternity-5.jpg',
             '/images/projects/maternity-ward/maternity-6.jpg',
         ],
-        description: `Commissioned by the Lordina Foundation, this maternity ward project in Atebubu was designed to significantly improve maternal and childcare services in the region. The facility provides a modern, well-equipped environment for expectant mothers, ensuring safe deliveries and quality postnatal care.
+        description: `Commissioned by The Lordina Foundation, this maternity ward project in Atebubu was designed to significantly improve maternal and childcare services in the region. The facility provides a modern, well-equipped environment for expectant mothers, ensuring safe deliveries and quality postnatal care.
 
 The building incorporates specialized medical areas, including delivery rooms, recovery wards, and neonatal care spaces, all built to the highest healthcare standards while ensuring comfort and dignity for patients and medical staff.`,
         scope: [
@@ -270,9 +270,9 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
     },
 
     {
-        id: 'trassaco-residence',
+        id: 'km-apartments',
         category: 'Residential',
-        title: 'Trassaco (2) 5-Bedroom Residence',
+        title: 'KM Apartments',
         shortDescription: 'An elegant dual 5-bedroom luxury residential development',
         location: 'Trassaco Valley, Accra',
         year: '2024',
@@ -289,7 +289,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
             '/images/projects/trassaco/Trassaco 7.jpg',
             '/images/projects/trassaco/Trassaco 8.jpg',
         ],
-        description: 'Located in the prestigious Trassaco Valley, this dual 5-bedroom luxury residence combines premium materials with modern architectural layouts to deliver absolute comfort and elegance. The design balances privacy with spacious indoor-outdoor entertainment areas.',
+        description: 'Located in the prestigious Trassaco Valley, KM Apartments is a dual 5-bedroom luxury development that combines premium materials with modern architectural layouts to deliver absolute comfort and elegance. The design balances privacy with spacious indoor-outdoor entertainment areas.',
         scope: [
             'Structural works and foundation',
             'Plastering, painting, and high-end finishes',
@@ -398,7 +398,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
     {
         id: 'tp-academy',
         category: 'Community',
-        title: 'TP Academy',
+        title: 'TP 5 Academy',
         shortDescription: 'Modern educational facility designed for next-generation learning',
         location: 'Accra, Ghana',
         year: '2024',
@@ -419,7 +419,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
             '/images/projects/tp-academy/WhatsApp Image 2026-07-07 at 09.42.20 (1).jpeg',
             '/images/projects/tp-academy/WhatsApp Image 2026-07-07 at 09.42.20 (2).jpeg',
         ],
-        description: 'TP Academy provides state-of-the-art educational spaces including smart classrooms, science labs, and sports arenas. Designed to foster collaborative learning.',
+        description: 'TP 5 Academy provides state-of-the-art educational spaces including smart classrooms, science labs, and sports arenas. Designed to foster collaborative learning.',
         scope: [
             'Structural building works and roofing',
             'Auditorium and classroom fittings',
@@ -433,11 +433,11 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
     {
         id: 'afro-bullion-office',
         category: 'Commercial',
-        title: 'Afro Bullion Mining Office Complex',
+        title: 'Afro Bullion Mine Limited',
         shortDescription: 'A premium corporate headquarters for mining operations',
         location: 'Accra, Ghana',
         year: '2023',
-        client: 'Afro Bullion Mining Ltd',
+        client: 'Afro Bullion Mine Limited',
         duration: '15 months',
         mainImage: '/images/projects/afro-bullion/Office Complex Afro Bullion Mining Ltd 1.jpeg',
         gallery: [
@@ -447,7 +447,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
             '/images/projects/afro-bullion/Office Complex Afro Bullion Mining Ltd 4.jpeg',
             '/images/projects/afro-bullion/Office Complex Afro Bullion Mining Ltd 5.jpeg',
         ],
-        description: 'This corporate office complex serves as the head office for Afro Bullion Mining Ltd. The building features modern boardrooms, secure vault facilities, open-plan workspaces, and administrative offices.',
+        description: 'This corporate office complex serves as the head office for Afro Bullion Mine Limited. The building features modern boardrooms, secure vault facilities, open-plan workspaces, and administrative offices.',
         scope: [
             'Reinforced concrete structure and foundation',
             'Secure vault facility integration',
@@ -582,11 +582,11 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
     {
         id: 'lordina-oti',
         category: 'Healthcare',
-        title: 'Maternity Ward Oti - Lordina Foundation',
+        title: 'Maternity Ward Oti - The Lordina Foundation',
         shortDescription: 'Modern maternal care ward for the Oti Region community',
         location: 'Oti Region, Ghana',
         year: '2023',
-        client: 'Lordina Foundation',
+        client: 'The Lordina Foundation',
         duration: '9 months',
         mainImage: '/images/projects/lordina-oti/WhatsApp Image 2026-07-07 at 15.18.59.jpeg',
         gallery: [
@@ -598,7 +598,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
             '/images/projects/lordina-oti/WhatsApp Image 2026-07-07 at 15.18.59 (5).jpeg',
             '/images/projects/lordina-oti/WhatsApp Image 2026-07-07 at 15.18.59 (6).jpeg'
         ],
-        description: 'A modern maternity ward constructed to serve the Oti Region under commission by the Lordina Foundation. Focuses on safe clinical spaces and modern delivery equipment to enhance healthcare.',
+        description: 'A modern maternity ward constructed to serve the Oti Region under commission by The Lordina Foundation. Focuses on safe clinical spaces and modern delivery equipment to enhance healthcare.',
         scope: [
             'Foundation and building structure works',
             'Labor and delivery suite setups',

@@ -9,6 +9,11 @@
       "source": "/projects/nag-residence-1",
       "destination": "/projects/nag-apartments",
       "permanent": true
+    },
+    {
+      "source": "/projects/trassaco-residence",
+      "destination": "/projects/km-apartments",
+      "permanent": true
     }
   ],
   "rewrites": [
