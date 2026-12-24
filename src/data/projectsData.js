@@ -329,10 +329,10 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
         outcome: 'A state-of-the-art contemporary home that perfectly satisfies the client\'s criteria for modern luxury living.'
     },
     {
-        id: 'prampram-staff-accommodation',
+        id: 'affordable-16-bed-apartment',
         category: 'Residential',
-        title: 'Prampram Staff Accommodation',
-        shortDescription: 'Modern housing facility for corporate staff members',
+        title: 'Affordable 16 Bed Apartment',
+        shortDescription: 'An affordable 16-bed apartment block in Prampram',
         location: 'Prampram, Greater Accra',
         year: '2023',
         client: 'Corporate Client',
@@ -350,7 +350,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
             '/images/projects/prampram/WhatsApp Image 2026-07-07 at 09.42.36.jpeg',
             '/images/projects/prampram/WhatsApp Image 2026-07-07 at 09.42.37 (1).jpeg',
         ],
-        description: 'Designed to accommodate company personnel, this residential block in Prampram provides modern living quarters with fully equipped amenities, prioritizing comfort and proximity to key industrial sites.',
+        description: 'This affordable 16-bed apartment block in Prampram provides modern, well-equipped living quarters, balancing comfort and durability with a cost-conscious build.',
         scope: [
             'Substructure and superstructure construction',
             'Utility connections and massive water storage installations',
@@ -359,13 +359,13 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
             'Common recreational areas and landscaping'
         ],
         challenges: 'Constructing near the coastal breeze of Prampram required using corrosion-resistant materials and specialized protective coatings.',
-        outcome: 'A highly functional, comfortable living environment that boosts staff productivity and convenience.'
+        outcome: 'A functional, comfortable and affordable place to live, built to last in a coastal setting.'
     },
     {
-        id: 'nag-residence-1',
+        id: 'nag-apartments',
         category: 'Residential',
-        title: 'NAG Residence 1',
-        shortDescription: 'A premium bespoke private residence',
+        title: 'NAG Apartments',
+        shortDescription: 'A premium bespoke apartment development',
         location: 'Accra, Ghana',
         year: '2024',
         client: 'Private Client',
@@ -384,7 +384,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
             '/images/projects/nag-residence/WhatsApp Image 2026-07-07 at 09.48.07 (3).jpeg',
             '/images/projects/nag-residence/WhatsApp Image 2026-07-07 at 09.48.07 copy.jpeg',
         ],
-        description: 'NAG Residence 1 is a spectacular custom-built residential property showing great architectural scale and luxurious interior design, custom tailored to the client\'s vision.',
+        description: 'NAG Apartments is a spectacular custom-built residential development showing great architectural scale and luxurious interior design, custom tailored to the client\'s vision.',
         scope: [
             'Site preparation, clearing, and excavation',
             'Reinforced concrete frame and foundation',
@@ -393,7 +393,7 @@ Built with a focus on hygiene, efficiency, and patient comfort, the health centr
             'Custom landscaping and external perimeter'
         ],
         challenges: 'Intricate custom design specifications called for meticulous construction oversight and zero tolerance for finish alignment deviations.',
-        outcome: 'A landmark private property that meets international residential standards.'
+        outcome: 'A landmark residential development that meets international standards.'
     },
     {
         id: 'tp-academy',

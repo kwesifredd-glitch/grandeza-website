@@ -1,4 +1,16 @@
 {
+  "redirects": [
+    {
+      "source": "/projects/prampram-staff-accommodation",
+      "destination": "/projects/affordable-16-bed-apartment",
+      "permanent": true
+    },
+    {
+      "source": "/projects/nag-residence-1",
+      "destination": "/projects/nag-apartments",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",
