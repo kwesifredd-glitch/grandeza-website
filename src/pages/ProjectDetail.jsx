@@ -1,7 +1,7 @@
 import { useParams, Link } from 'react-router-dom';
 import { useState } from 'react';
 import { MapPin, Calendar, Clock, CheckCircle, ChevronRight } from 'lucide-react';
-import { getProjectById } from '../data/projectsData';
+import { getProjectById, getProjectLabel } from '../data/projectsData';
 import AntigravityShapes from '../components/AntigravityShapes';
 import useSEO from '../hooks/useSEO';
 
@@ -64,7 +64,7 @@ const ProjectDetail = () => {
                             ],
                         })}</script>
                         <span className="section-subtitle" style={{ color: 'var(--primary-color)', display: 'block' }}>
-                            {project.category.toUpperCase()}
+                            {getProjectLabel(project.id).toUpperCase()}
                         </span>
                         <h1 className="heading-xl project-hero-title">{project.title}</h1>
                         <p className="text-lead" style={{ color: 'rgba(255,255,255,0.85)' }}>

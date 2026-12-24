@@ -1,7 +1,7 @@
 import AntigravityShapes from '../components/AntigravityShapes';
 import { Link } from 'react-router-dom';
 import { MapPin, Calendar } from 'lucide-react';
-import { projectsData } from '../data/projectsData';
+import { projectsData, getProjectLabel } from '../data/projectsData';
 import useSEO from '../hooks/useSEO';
 
 const Projects = () => {
@@ -45,7 +45,7 @@ const Projects = () => {
                             >
                                 <img loading="lazy" decoding="async" src={project.mainImage} alt={project.title} />
                                 <div className="project-overlay">
-                                    <span className="project-cat">{project.category}</span>
+                                    <span className="project-cat">{getProjectLabel(project.id)}</span>
                                     <h3 className="project-title">{project.title}</h3>
                                     <div className="project-more">
                                         <div>

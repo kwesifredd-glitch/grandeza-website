@@ -675,3 +675,9 @@ export const getProjectsByCategory = (category) => {
     if (category === 'All') return projectsData;
     return projectsData.filter(project => project.category === category);
 };
+
+// Display label: projects are numbered by their order in this list (Project 01, Project 02, ...)
+export const getProjectLabel = (id) => {
+    const index = projectsData.findIndex(project => project.id === id);
+    return index === -1 ? 'Project' : `Project ${String(index + 1).padStart(2, '0')}`;
+};
