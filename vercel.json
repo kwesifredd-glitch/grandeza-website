@@ -14,6 +14,11 @@
       "source": "/projects/trassaco-residence",
       "destination": "/projects/km-apartments",
       "permanent": true
+    },
+    {
+      "source": "/projects/luxury-farmhouse",
+      "destination": "/projects",
+      "permanent": true
     }
   ],
   "rewrites": [

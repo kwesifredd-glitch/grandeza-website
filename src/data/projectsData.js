@@ -66,39 +66,6 @@ Working with traditional architects and contemporary engineers, we created a str
         outcome: 'The completed palace has become an iconic landmark in the Savannah Region, successfully preserving cultural identity while providing a functional, modern facility for traditional governance.'
     },
     {
-        id: 'luxury-farmhouse',
-        category: 'Residential',
-        title: 'Luxury Farmhouse Estate',
-        shortDescription: 'Contemporary design harmonizing with natural surroundings',
-        location: 'Adenta, Greater Accra',
-        year: '2024',
-        client: 'Private',
-        duration: '10 months',
-        mainImage: '/images/projects/farmhouse/farmhouse-1.jpg',
-        gallery: [
-            '/images/projects/farmhouse/farmhouse-1.jpg',
-            '/images/projects/farmhouse/farmhouse-2.jpg',
-            '/images/projects/farmhouse/farmhouse-3.jpg',
-            '/images/projects/farmhouse/farmhouse-4.jpg',
-            '/images/projects/farmhouse/farmhouse-5.jpg',
-            '/images/projects/farmhouse/farmhouse-6.jpg',
-        ],
-        description: `This luxury farmhouse estate exemplifies modern residential architecture integrated seamlessly with the natural landscape. Spanning 2 acres, the property features a main residence, guest house, and various recreational facilities, all designed with sustainability and luxury in mind.
-
-The design philosophy centered on creating indoor-outdoor living spaces that maximize natural light and ventilation while providing privacy and comfort. High-end finishes, smart home technology, and eco-friendly systems were integrated throughout the property.`,
-        scope: [
-            '5-bedroom main house',
-            '2-bedroom guest house',
-            'Swimming pool and deck',
-            'Home automation systems',
-            'Solar power installation',
-            'Landscaping and irrigation',
-            'Security systems and perimeter fencing'
-        ],
-        challenges: 'Managing the sloped terrain while maintaining the natural landscape, and coordinating various specialized contractors for high-end finishes and smart home installations.',
-        outcome: 'A stunning residential property that sets new standards for luxury living in Ghana, combining modern amenities with environmental consciousness and architectural excellence.'
-    },
-    {
         id: 'corporate-office',
         category: 'Residential',
         title: 'TP Residence',
