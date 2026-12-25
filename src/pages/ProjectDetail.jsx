@@ -1,7 +1,7 @@
 import { useParams, Link } from 'react-router-dom';
 import { useState } from 'react';
 import { MapPin, Calendar, Clock, ChevronRight } from 'lucide-react';
-import { getProjectById, getProjectLabel } from '../data/projectsData';
+import { getProjectById } from '../data/projectsData';
 import AntigravityShapes from '../components/AntigravityShapes';
 import useSEO from '../hooks/useSEO';
 
@@ -63,9 +63,6 @@ const ProjectDetail = () => {
                                 { '@type': 'ListItem', position: 3, name: project.title, item: `https://www.grandezaconstr.com/projects/${id}` },
                             ],
                         })}</script>
-                        <span className="section-subtitle" style={{ color: 'var(--primary-color)', display: 'block' }}>
-                            {getProjectLabel(project.id).toUpperCase()}
-                        </span>
                         <h1 className="heading-xl project-hero-title">{project.title}</h1>
                         <p className="text-lead" style={{ color: 'rgba(255,255,255,0.85)' }}>
                             {project.shortDescription}

@@ -2,7 +2,7 @@ import AntigravityShapes from '../components/AntigravityShapes';
 import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle } from 'lucide-react';
 import { useState, useEffect } from 'react';
-import { projectsData, getProjectLabel } from '../data/projectsData';
+import { projectsData } from '../data/projectsData';
 import useSEO from '../hooks/useSEO';
 import PhotoSlideshow from '../components/PhotoSlideshow';
 
@@ -300,7 +300,6 @@ const Home = () => {
                             <Link key={project.id} to={`/projects/${project.id}`} className="project-card">
                                 <img loading="lazy" decoding="async" src={project.mainImage} alt={project.title} />
                                 <div className="project-overlay">
-                                    <span className="project-cat">{getProjectLabel(project.id)}</span>
                                     <h3 className="project-title">{project.title}</h3>
                                     <div className="project-more">
                                         <div><p className="project-desc">{project.shortDescription}</p></div>
