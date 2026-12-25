@@ -2,7 +2,10 @@ import AntigravityShapes from '../components/AntigravityShapes';
 import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle } from 'lucide-react';
 import { useState, useEffect } from 'react';
-import { projectsData } from '../data/projectsData';
+import { getProjectById } from '../data/projectsData';
+
+// Featured on the home page, in this order
+const FEATURED_PROJECT_IDS = ['damongo-palace', 'corporate-office', 'seed-of-life-fertility-center'];
 import useSEO from '../hooks/useSEO';
 import PhotoSlideshow from '../components/PhotoSlideshow';
 
@@ -296,7 +299,7 @@ const Home = () => {
                         <p className="text-lead">View our completed projects, then get in touch with us</p>
                     </div>
                     <div className="projects-grid">
-                        {projectsData.slice(0, 3).map((project) => (
+                        {FEATURED_PROJECT_IDS.map(getProjectById).filter(Boolean).map((project) => (
                             <Link key={project.id} to={`/projects/${project.id}`} className="project-card">
                                 <img loading="lazy" decoding="async" src={project.mainImage} alt={project.title} />
                                 <div className="project-overlay">
