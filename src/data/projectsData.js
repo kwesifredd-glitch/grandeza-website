@@ -267,9 +267,16 @@ Designed for a seamless indoor-outdoor experience, the residence incorporates su
             '/images/projects/maternity-ward/maternity-1.jpg',
             '/images/projects/maternity-ward/maternity-2.jpg',
             '/images/projects/maternity-ward/maternity-3.jpg',
+            '/images/projects/maternity-ward/maternity-7.jpg',
+            '/images/projects/maternity-ward/maternity-8.jpg',
             '/images/projects/maternity-ward/maternity-4.jpg',
+            '/images/projects/maternity-ward/maternity-9.jpg',
+            '/images/projects/maternity-ward/maternity-10.jpg',
+            '/images/projects/maternity-ward/maternity-11.jpg',
             '/images/projects/maternity-ward/maternity-5.jpg',
+            '/images/projects/maternity-ward/maternity-12.jpg',
             '/images/projects/maternity-ward/maternity-6.jpg',
+            '/images/projects/maternity-ward/maternity-13.jpg',
         ],
         description: `Commissioned by The Lordina Foundation, this maternity ward project in Atebubu was designed to significantly improve maternal and childcare services in the region. The facility provides a modern, well-equipped environment for expectant mothers, ensuring safe deliveries and quality postnatal care.
 
