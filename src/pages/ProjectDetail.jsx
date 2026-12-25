@@ -1,6 +1,6 @@
 import { useParams, Link } from 'react-router-dom';
 import { useState } from 'react';
-import { MapPin, Calendar, Clock, CheckCircle, ChevronRight } from 'lucide-react';
+import { MapPin, Calendar, Clock, ChevronRight } from 'lucide-react';
 import { getProjectById, getProjectLabel } from '../data/projectsData';
 import AntigravityShapes from '../components/AntigravityShapes';
 import useSEO from '../hooks/useSEO';
@@ -157,7 +157,7 @@ const ProjectDetail = () => {
                             </div>
 
                             {/* Project Description */}
-                            <div style={{ marginBottom: '60px' }}>
+                            <div>
                                 <h2 className="heading-lg" style={{ marginBottom: '25px' }}>Project Overview</h2>
                                 {project.description.split('\n\n').map((paragraph, index) => (
                                     <p key={index} style={{
@@ -170,69 +170,6 @@ const ProjectDetail = () => {
                                     </p>
                                 ))}
                             </div>
-
-                            {/* Scope of Work */}
-                            {project.scope?.length > 0 && (
-                            <div style={{ marginBottom: '60px' }}>
-                                <h2 className="heading-lg" style={{ marginBottom: '25px' }}>Scope of Work</h2>
-                                <div className="project-scope-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '15px' }}>
-                                    {project.scope.map((item, index) => (
-                                        <div key={index} style={{
-                                            display: 'flex',
-                                            alignItems: 'flex-start',
-                                            gap: '15px',
-                                            padding: '15px',
-                                            backgroundColor: 'var(--light-gray)',
-                                            borderLeft: '3px solid var(--primary-color)'
-                                        }}>
-                                            <CheckCircle size={20} color="var(--primary-color)" style={{ flexShrink: 0, marginTop: '2px' }} />
-                                            <span style={{ fontSize: '0.938rem', color: 'var(--text-color)' }}>{item}</span>
-                                        </div>
-                                    ))}
-                                </div>
-                            </div>
-                            )}
-
-                            {/* Challenges & Solutions */}
-                            {project.challenges && (
-                            <div style={{ marginBottom: '60px' }}>
-                                <h2 className="heading-lg" style={{ marginBottom: '25px' }}>Challenges & Solutions</h2>
-                                <div style={{
-                                    padding: '30px',
-                                    backgroundColor: 'var(--light-gray)',
-                                    borderLeft: '4px solid var(--primary-color)'
-                                }}>
-                                    <p style={{
-                                        color: 'var(--text-light)',
-                                        lineHeight: 1.8,
-                                        fontSize: '1rem'
-                                    }}>
-                                        {project.challenges}
-                                    </p>
-                                </div>
-                            </div>
-                            )}
-
-                            {/* Project Outcome */}
-                            {project.outcome && (
-                            <div>
-                                <h2 className="heading-lg" style={{ marginBottom: '25px' }}>Project Outcome</h2>
-                                <div style={{
-                                    padding: '30px',
-                                    backgroundColor: 'rgba(226, 101, 57, 0.05)',
-                                    border: '1px solid var(--primary-color)'
-                                }}>
-                                    <p style={{
-                                        color: 'var(--text-color)',
-                                        lineHeight: 1.8,
-                                        fontSize: '1rem',
-                                        fontWeight: 500
-                                    }}>
-                                        {project.outcome}
-                                    </p>
-                                </div>
-                            </div>
-                            )}
                         </div>
 
                         {/* Right Column - Project Details */}
