@@ -7,7 +7,7 @@ import useSEO from '../hooks/useSEO';
 const Projects = () => {
     useSEO({
         title: 'Our Projects',
-        description: 'Browse Grandeza Construction’s portfolio of completed projects across Ghana — residential, commercial, government, community, civil, and healthcare infrastructure.',
+        description: 'Browse Grandeza Construction’s portfolio of completed and ongoing projects across Ghana — residential, commercial, government, community, civil, and healthcare infrastructure.',
         canonicalPath: '/projects',
         keywords: 'construction projects Ghana, building portfolio Ghana, civil engineering projects, completed projects Accra',
         image: 'https://www.grandezaconstr.com/images/Home-banner.jpg',
@@ -26,7 +26,7 @@ const Projects = () => {
                     <div className="hero-content" style={{ margin: '0 auto' }}>
                         <h1 className="heading-xl">Our <span style={{ color: 'var(--primary-color)' }}>Projects</span></h1>
                         <p className="text-lead" style={{ color: 'rgba(255,255,255,0.8)' }}>
-                            Explore our portfolio of completed construction projects across Ghana
+                            Explore our portfolio of completed and ongoing construction projects across Ghana
                         </p>
                     </div>
                 </div>
