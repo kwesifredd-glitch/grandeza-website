@@ -2,6 +2,7 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import CustomCursor from './components/CustomCursor';
 import ScrollToTop from './components/ScrollToTop';
+import { lazy, Suspense } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
 
@@ -15,8 +16,19 @@ import Blog from './pages/Blog';
 import Careers from './pages/Careers';
 import Contact from './pages/Contact';
 
+// Projects dashboard (loaded only when someone opens /admin)
+const AdminApp = lazy(() => import('./admin/AdminApp'));
+
 function App() {
   const location = useLocation();
+
+  if (location.pathname === '/admin' || location.pathname.startsWith('/admin/')) {
+    return (
+      <Suspense fallback={null}>
+        <AdminApp />
+      </Suspense>
+    );
+  }
 
   return (
     <>

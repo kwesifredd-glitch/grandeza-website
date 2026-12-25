@@ -147,6 +147,7 @@
     (function () {
       var el = document.getElementById('splash');
       if (!el) return;
+      if (location.pathname.indexOf('/admin') === 0) { el.remove(); return; }
       var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       var minTime = reduce ? 400 : 1900, start = Date.now(), done = false;
       function hide() {
