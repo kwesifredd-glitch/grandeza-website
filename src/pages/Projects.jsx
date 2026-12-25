@@ -1,10 +1,33 @@
 import AntigravityShapes from '../components/AntigravityShapes';
-import { Link } from 'react-router-dom';
-import { MapPin, Calendar } from 'lucide-react';
+import { useMemo } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
+import { MapPin, Calendar, Search, X } from 'lucide-react';
 import { projectsData } from '../data/projectsData';
 import useSEO from '../hooks/useSEO';
 
+const normalize = (text) => (text || '').toString().normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+const searchText = (p) => normalize([p.title, p.shortDescription, p.location, p.client, p.year, p.description].join(' '));
+
 const Projects = () => {
+    const [searchParams, setSearchParams] = useSearchParams();
+    const query = searchParams.get('q') || '';
+
+    const setQuery = (value) => {
+        const next = new URLSearchParams(searchParams);
+        if (value) next.set('q', value); else next.delete('q');
+        setSearchParams(next, { replace: true });
+    };
+
+    const results = useMemo(() => {
+        const words = normalize(query).split(/\s+/).filter(Boolean);
+        if (!words.length) return projectsData;
+        return projectsData.filter((p) => {
+            const text = searchText(p);
+            return words.every((w) => text.includes(w));
+        });
+    }, [query]);
+
     useSEO({
         title: 'Our Projects',
         description: 'Browse Grandeza Construction’s portfolio of completed and ongoing projects across Ghana — residential, commercial, government, community, civil, and healthcare infrastructure.',
@@ -35,9 +58,40 @@ const Projects = () => {
             {/* Projects Section */}
             <section className="section-padding">
                 <div className="container">
+                    {/* Search */}
+                    <form className="project-search" role="search" onSubmit={(e) => e.preventDefault()}>
+                        <label htmlFor="project-search-input" className="sr-only">Search projects</label>
+                        <Search size={20} className="project-search-icon" aria-hidden="true" />
+                        <input
+                            id="project-search-input"
+                            type="search"
+                            value={query}
+                            onChange={(e) => setQuery(e.target.value)}
+                            placeholder="Search by project name, place or client"
+                            autoComplete="off"
+                        />
+                        {query && (
+                            <button type="button" className="project-search-clear" onClick={() => setQuery('')} aria-label="Clear search">
+                                <X size={18} aria-hidden="true" />
+                            </button>
+                        )}
+                    </form>
+                    <p className="project-search-count" aria-live="polite">
+                        {query
+                            ? `${results.length} ${results.length === 1 ? 'project' : 'projects'} found for “${query}”`
+                            : `${projectsData.length} projects`}
+                    </p>
+
+                    {results.length === 0 && (
+                        <div className="project-search-empty">
+                            <p>No projects match “{query}”. Try another word, such as a town or the type of building.</p>
+                            <button type="button" className="btn btn-primary" onClick={() => setQuery('')}>Show all projects</button>
+                        </div>
+                    )}
+
                     {/* Projects Grid */}
                     <div className="projects-grid">
-                        {projectsData.map((project) => (
+                        {results.map((project) => (
                             <Link
                                 key={project.id}
                                 to={`/projects/${project.id}`}
@@ -51,7 +105,7 @@ const Projects = () => {
                                             <p className="project-desc">{project.shortDescription}</p>
                                             <div className="project-meta">
                                                 <span><MapPin size={15} aria-hidden="true" />{project.location}</span>
-                                                <span><Calendar size={15} aria-hidden="true" />{project.year}</span>
+                                                {project.year && <span><Calendar size={15} aria-hidden="true" />{project.year}</span>}
                                             </div>
                                         </div>
                                     </div>
