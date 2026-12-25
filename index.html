@@ -49,14 +49,13 @@
   <meta name="twitter:image" content="https://www.grandezaconstr.com/images/Home-banner.jpg" />
 
 
-  <!-- ── Splash screen (brand icon animation, once per visit) ───────── -->
+  <!-- ── Splash screen (brand icon animation on every page load) ───────── -->
   <link rel="preload" as="image" href="/images/splash/diamond.png" />
   <link rel="preload" as="image" href="/images/splash/g.png" />
   <style>
     #splash{position:fixed;inset:0;z-index:99999;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;transition:opacity .55s ease,visibility .55s ease}
     #splash.splash-done{opacity:0;visibility:hidden}
     #splash.splash-done .splash-mark{transform:scale(1.08)}
-    .splash-skip #splash{display:none}
     .splash-mark{position:relative;width:min(150px,38vw);aspect-ratio:320/321;transition:transform .55s ease}
     .splash-mark img{position:absolute;inset:0;width:100%;height:100%}
     .splash-diamond{animation:splashDiamond .75s cubic-bezier(.2,.9,.25,1.15) both}
@@ -70,9 +69,6 @@
     @keyframes splashBar{0%{transform:translateX(-100%)}100%{transform:translateX(250%)}}
     @media (prefers-reduced-motion:reduce){.splash-diamond,.splash-g,.splash-word,.splash-bar{animation-duration:.01s;animation-delay:0s}.splash-bar{display:none}}
   </style>
-  <script>
-    try { if (sessionStorage.getItem('gz-splash')) document.documentElement.classList.add('splash-skip'); } catch (e) {}
-  </script>
 
   <!-- ── Google Fonts: Montserrat ──────────────────────────────────── -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -151,7 +147,6 @@
     (function () {
       var el = document.getElementById('splash');
       if (!el) return;
-      if (document.documentElement.classList.contains('splash-skip')) { el.remove(); return; }
       var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       var minTime = reduce ? 400 : 1900, start = Date.now(), done = false;
       function hide() {
@@ -159,7 +154,6 @@
         var wait = Math.max(0, minTime - (Date.now() - start));
         setTimeout(function () {
           el.classList.add('splash-done');
-          try { sessionStorage.setItem('gz-splash', '1'); } catch (e) {}
           setTimeout(function () { el.remove(); }, 650);
         }, wait);
       }
