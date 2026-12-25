@@ -2498,3 +2498,7 @@ nav.breadcrumb {
 .project-search-empty{text-align:center;padding:40px 20px 60px;color:var(--secondary-color)}
 .project-search-empty p{margin-bottom:22px;font-size:1.05rem}
 @media (max-width:576px){.project-search input{font-size:16px;padding:13px 48px}.project-search-count{margin-bottom:26px}}
+
+/* Brand G-stroke pattern on the orange call-to-action bands (Services, Projects) */
+.pattern-orange{background-image:url(/images/patterns/g-pattern-orange.svg);background-repeat:repeat;background-size:340px;background-position:center top}
+@media (max-width:768px){.pattern-orange{background-size:250px}}

@@ -118,7 +118,7 @@ const Projects = () => {
             </section>
 
             {/* CTA Section */}
-            <section className="section-padding" style={{
+            <section className="section-padding pattern-orange" style={{
                 backgroundColor: 'var(--primary-color)',
                 color: 'var(--white)',
                 textAlign: 'center'

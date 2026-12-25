@@ -136,7 +136,7 @@ const Services = () => {
             </section>
 
             {/* CTA */}
-            <section className="section-padding" style={{ backgroundColor: 'var(--primary-color)', textAlign: 'center', color: 'var(--white)' }}>
+            <section className="section-padding pattern-orange" style={{ backgroundColor: 'var(--primary-color)', textAlign: 'center', color: 'var(--white)' }}>
                 <div className="container">
                     <h2 className="heading-lg" style={{ color: 'var(--white)' }}>Ready to Build Your Dream?</h2>
                     <p className="text-lead" style={{ color: 'var(--white)', marginBottom: '30px' }}>Let us help you bring your project to life with our expert services.</p>
