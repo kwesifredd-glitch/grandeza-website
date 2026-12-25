@@ -91,6 +91,7 @@ const ProjectDetail = () => {
                             </div>
                             <p style={{ fontSize: '1.125rem', color: 'var(--secondary-color)', fontWeight: 600 }}>{project.location}</p>
                         </div>
+                        {project.year && (
                         <div>
                             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '10px', marginBottom: '10px' }}>
                                 <Calendar size={20} />
@@ -98,6 +99,7 @@ const ProjectDetail = () => {
                             </div>
                             <p style={{ fontSize: '1.125rem', color: 'var(--secondary-color)', fontWeight: 600 }}>{project.year}</p>
                         </div>
+                        )}
 
                         {project.duration && (
                         <div>
@@ -214,6 +216,7 @@ const ProjectDetail = () => {
                                         <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,0.9)' }}>{project.location}</p>
                                     </div>
 
+                                    {project.year && (
                                     <div style={{ borderTop: '1px solid rgba(255,255,255,0.1)', paddingTop: '25px' }}>
                                         <p style={{
                                             fontSize: '0.875rem',
@@ -227,6 +230,7 @@ const ProjectDetail = () => {
                                         </p>
                                         <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,0.9)' }}>{project.year}</p>
                                     </div>
+                                    )}
                                     {project.duration && (
                                     <div style={{ borderTop: '1px solid rgba(255,255,255,0.1)', paddingTop: '25px' }}>
                                         <p style={{
