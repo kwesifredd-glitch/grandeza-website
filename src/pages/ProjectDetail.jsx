@@ -17,7 +17,7 @@ const ProjectDetail = () => {
             ? `${project.title} — ${project.location}. ${project.description ? project.description.slice(0, 130) : 'A quality construction project by Grandeza Construction Limited in Ghana.'}`
             : 'Project details — Grandeza Construction Limited.',
         canonicalPath: `/projects/${id}`,
-        image: project ? `https://www.grandezaconstr.com${project.mainImage}` : undefined,
+        image: project ? `https://www.grandezaconstr.com${encodeURI(project.mainImage)}` : undefined,
         keywords: project ? `${project.title}, construction Ghana, ${project.category}, Grandeza project` : 'construction project Ghana',
     });
 
@@ -38,7 +38,7 @@ const ProjectDetail = () => {
         <>
             {/* Page Header */}
             <section className="hero hero-page hero-project" style={{
-                background: `linear-gradient(rgba(19, 36, 66, 0.85), rgba(19, 36, 66, 0.85)), url(${project.mainImage})`,
+                background: `linear-gradient(rgba(19, 36, 66, 0.85), rgba(19, 36, 66, 0.85)), url("${encodeURI(project.mainImage)}")`,
                 backgroundSize: 'cover',
                 backgroundPosition: 'center'
             }}>
