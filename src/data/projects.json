@@ -322,7 +322,7 @@
   {
     "id": "bridge-infrastructure",
     "category": "Project",
-    "title": "10 Temples Assemblies of God Church",
+    "title": "Construction of 10 Legacy Temples - Assemblies Of God Church",
     "shortDescription": "Modern religious complex for the Assemblies of God community",
     "location": "Accra, Ghana",
     "year": "2023",
@@ -427,9 +427,8 @@
     "title": "HY Residence",
     "shortDescription": "A modern luxury residence in the heart of East Legon",
     "location": "East Legon, Accra",
-    "year": "2024",
+    "year": "Ongoing",
     "client": "Private Client",
-    "duration": "12 months",
     "mainImage": "/images/projects/hy-residence/HY Residence - East Legon 1.jpeg",
     "gallery": [
       "/images/projects/hy-residence/HY Residence - East Legon 1.jpeg",
@@ -438,7 +437,7 @@
       "/images/projects/hy-residence/HY Residence - East Legon 4.jpeg",
       "/images/projects/hy-residence/HY Residence - East Legon 5.jpeg"
     ],
-    "description": "HY Residence is a sleek, contemporary private residential property developed in East Legon. The design focuses on maximization of natural light, smart automated systems, and high-end privacy controls.",
+    "description": "HY Residence is a sleek, contemporary private residential property developed in East Legon. The design focuses on maximization of natural light, smart automated systems, and high-end privacy controls.\n\nConstruction is under way.",
     "scope": [
       "Foundations and concrete frame construction",
       "Smart home security and automation integration",

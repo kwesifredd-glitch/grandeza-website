@@ -95,7 +95,7 @@ const ProjectDetail = () => {
                         <div>
                             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '10px', marginBottom: '10px' }}>
                                 <Calendar size={20} />
-                                <strong style={{ fontSize: '0.875rem', textTransform: 'uppercase', letterSpacing: '1px' }}>Year</strong>
+                                <strong style={{ fontSize: '0.875rem', textTransform: 'uppercase', letterSpacing: '1px' }}>{/^\d{4}$/.test(project.year) ? 'Year' : 'Status'}</strong>
                             </div>
                             <p style={{ fontSize: '1.125rem', color: 'var(--secondary-color)', fontWeight: 600 }}>{project.year}</p>
                         </div>
@@ -226,7 +226,7 @@ const ProjectDetail = () => {
                                             letterSpacing: '1px',
                                             fontWeight: 600
                                         }}>
-                                            Completion Year
+                                            {/^\d{4}$/.test(project.year) ? 'Completion Year' : 'Status'}
                                         </p>
                                         <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,0.9)' }}>{project.year}</p>
                                     </div>
