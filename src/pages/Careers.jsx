@@ -1,6 +1,21 @@
 import AntigravityShapes from '../components/AntigravityShapes';
-import { Link } from 'react-router-dom';
 import useSEO from '../hooks/useSEO';
+
+const WHATSAPP_NUMBER = '233548330807';
+const CAREERS_EMAIL = 'info@grandezaconstr.com';
+
+const JOBS = [
+    { title: 'Subcontractor', type: 'Contract' },
+    { title: 'Engineers', type: 'Full Time' },
+    { title: 'Project Managers', type: 'Full Time' },
+    { title: 'Foremen', type: 'Full Time' },
+];
+
+const whatsappLink = (role) =>
+    `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(`Hello Grandeza Construction, I would like to apply for the ${role} position.`)}`;
+
+const emailLink = (role) =>
+    `mailto:${CAREERS_EMAIL}?subject=${encodeURIComponent(`Application: ${role}`)}&body=${encodeURIComponent(`Hello Grandeza Construction,\n\nI would like to apply for the ${role} position. My CV is attached.\n\n`)}`;
 
 const Careers = () => {
     useSEO({
@@ -68,69 +83,35 @@ const Careers = () => {
                     </div>
 
                     <div style={{ marginTop: '50px', display: 'grid', gap: '25px' }}>
-                        {/* Job 1 */}
-                        <div style={{ background: 'white', padding: '40px', border: '1px solid var(--border-color)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '30px', transition: 'var(--transition)' }}
+                        {JOBS.map((job) => (
+                        <div key={job.title} className="job-card" style={{ background: 'white', padding: '40px', border: '1px solid var(--border-color)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '30px', transition: 'var(--transition)' }}
                             onMouseEnter={(e) => e.currentTarget.style.borderLeft = '5px solid var(--primary-color)'}
                             onMouseLeave={(e) => e.currentTarget.style.borderLeft = '1px solid var(--border-color)'}>
                             <div>
-                                <h3 style={{ fontSize: '1.625rem', marginBottom: '12px', fontWeight: 700 }}>Senior Civil Engineer</h3>
+                                <h3 style={{ fontSize: '1.625rem', marginBottom: '12px', fontWeight: 700 }}>{job.title}</h3>
                                 <div style={{ display: 'flex', gap: '30px', flexWrap: 'wrap', marginTop: '12px' }}>
                                     <span style={{ color: 'var(--text-light)', fontSize: '0.938rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
                                         <i className="fas fa-map-marker-alt" style={{ color: 'var(--primary-color)' }}></i> Accra, Ghana
                                     </span>
                                     <span style={{ color: 'var(--text-light)', fontSize: '0.938rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                                        <i className="fas fa-clock" style={{ color: 'var(--primary-color)' }}></i> Full Time
-                                    </span>
-                                    <span style={{ color: 'var(--text-light)', fontSize: '0.938rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                                        <i className="fas fa-dollar-sign" style={{ color: 'var(--primary-color)' }}></i> Competitive
+                                        <i className="fas fa-clock" style={{ color: 'var(--primary-color)' }}></i> {job.type}
                                     </span>
                                 </div>
                             </div>
-                            <Link to="/contact" className="btn btn-primary">Apply Now</Link>
-                        </div>
-
-                        {/* Job 2 */}
-                        <div style={{ background: 'white', padding: '40px', border: '1px solid var(--border-color)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '30px', transition: 'var(--transition)' }}
-                            onMouseEnter={(e) => e.currentTarget.style.borderLeft = '5px solid var(--primary-color)'}
-                            onMouseLeave={(e) => e.currentTarget.style.borderLeft = '1px solid var(--border-color)'}>
-                            <div>
-                                <h3 style={{ fontSize: '1.625rem', marginBottom: '12px', fontWeight: 700 }}>Site Supervisor</h3>
-                                <div style={{ display: 'flex', gap: '30px', flexWrap: 'wrap', marginTop: '12px' }}>
-                                    <span style={{ color: 'var(--text-light)', fontSize: '0.938rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                                        <i className="fas fa-map-marker-alt" style={{ color: 'var(--primary-color)' }}></i> Kumasi, Ghana
-                                    </span>
-                                    <span style={{ color: 'var(--text-light)', fontSize: '0.938rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                                        <i className="fas fa-clock" style={{ color: 'var(--primary-color)' }}></i> Contract
-                                    </span>
-                                    <span style={{ color: 'var(--text-light)', fontSize: '0.938rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                                        <i className="fas fa-dollar-sign" style={{ color: 'var(--primary-color)' }}></i> Competitive
-                                    </span>
-                                </div>
+                            <div className="job-apply" style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
+                                <a href={whatsappLink(job.title)} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+                                    <i className="fab fa-whatsapp" aria-hidden="true"></i> Apply on WhatsApp
+                                </a>
+                                <a href={emailLink(job.title)} className="btn btn-outline-dark">
+                                    <i className="fas fa-envelope" aria-hidden="true"></i> Apply by Email
+                                </a>
                             </div>
-                            <Link to="/contact" className="btn btn-primary">Apply Now</Link>
                         </div>
-
-                        {/* Job 3 */}
-                        <div style={{ background: 'white', padding: '40px', border: '1px solid var(--border-color)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '30px', transition: 'var(--transition)' }}
-                            onMouseEnter={(e) => e.currentTarget.style.borderLeft = '5px solid var(--primary-color)'}
-                            onMouseLeave={(e) => e.currentTarget.style.borderLeft = '1px solid var(--border-color)'}>
-                            <div>
-                                <h3 style={{ fontSize: '1.625rem', marginBottom: '12px', fontWeight: 700 }}>Architectural Drafter</h3>
-                                <div style={{ display: 'flex', gap: '30px', flexWrap: 'wrap', marginTop: '12px' }}>
-                                    <span style={{ color: 'var(--text-light)', fontSize: '0.938rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                                        <i className="fas fa-map-marker-alt" style={{ color: 'var(--primary-color)' }}></i> Accra, Ghana
-                                    </span>
-                                    <span style={{ color: 'var(--text-light)', fontSize: '0.938rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                                        <i className="fas fa-clock" style={{ color: 'var(--primary-color)' }}></i> Full Time
-                                    </span>
-                                    <span style={{ color: 'var(--text-light)', fontSize: '0.938rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                                        <i className="fas fa-dollar-sign" style={{ color: 'var(--primary-color)' }}></i> Competitive
-                                    </span>
-                                </div>
-                            </div>
-                            <Link to="/contact" className="btn btn-primary">Apply Now</Link>
-                        </div>
+                        ))}
                     </div>
+                    <p style={{ textAlign: 'center', marginTop: '35px', color: 'var(--text-light)' }}>
+                        Send your CV to <a href="mailto:info@grandezaconstr.com" style={{ color: 'var(--primary-color)', fontWeight: 600 }}>info@grandezaconstr.com</a> or WhatsApp <a href="https://wa.me/233548330807" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary-color)', fontWeight: 600 }}>+233 54 833 0807</a>.
+                    </p>
                 </div>
             </section>
         </>
