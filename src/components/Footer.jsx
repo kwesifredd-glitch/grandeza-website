@@ -307,7 +307,7 @@ const Footer = () => {
                         </a>
                     </p>
                     <div style={{ display: 'flex', gap: '30px' }}>
-                        <a href="#" style={{
+                        <Link to="/terms" style={{
                             fontSize: '0.875rem',
                             color: '#6a6a6a',
                             transition: 'var(--transition)'
@@ -315,8 +315,8 @@ const Footer = () => {
                             onMouseEnter={(e) => e.target.style.color = 'var(--primary-color)'}
                             onMouseLeave={(e) => e.target.style.color = '#6a6a6a'}>
                             Terms of Use
-                        </a>
-                        <a href="#" style={{
+                        </Link>
+                        <Link to="/privacy" style={{
                             fontSize: '0.875rem',
                             color: '#6a6a6a',
                             transition: 'var(--transition)'
@@ -324,7 +324,7 @@ const Footer = () => {
                             onMouseEnter={(e) => e.target.style.color = 'var(--primary-color)'}
                             onMouseLeave={(e) => e.target.style.color = '#6a6a6a'}>
                             Privacy Policy
-                        </a>
+                        </Link>
                     </div>
                 </div>
             </div>
