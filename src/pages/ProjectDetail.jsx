@@ -72,13 +72,13 @@ const ProjectDetail = () => {
             </section>
 
             {/* Project Info Bar */}
-            <section style={{
+            <section className="project-infobar" style={{
                 backgroundColor: 'var(--primary-color)',
                 padding: '40px 0',
                 color: 'var(--white)'
             }}>
                 <div className="container">
-                    <div style={{
+                    <div className="project-infobar-grid" style={{
                         display: 'grid',
                         gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
                         gap: '40px',
