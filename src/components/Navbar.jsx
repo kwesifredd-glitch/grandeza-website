@@ -78,7 +78,7 @@ const Navbar = () => {
                         </li>
                         <li className="nav-contact">
                             <a href="tel:+233249723920"><Phone size={16} aria-hidden="true" /> +233 24 972 3920</a>
-                            <a href="mailto:admin@grandezaconstr.com"><Mail size={16} aria-hidden="true" /> admin@grandezaconstr.com</a>
+                            <a href="mailto:info@grandezaconstr.com"><Mail size={16} aria-hidden="true" /> info@grandezaconstr.com</a>
                             <span>Mon - Fri: 8:00am - 5:00pm</span>
                         </li>
                     </ul>

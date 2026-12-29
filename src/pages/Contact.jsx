@@ -103,7 +103,7 @@ const Contact = () => {
                                 <div className="icon-box"><i className="fas fa-envelope"></i></div>
                                 <div>
                                     <h4>Email Us</h4>
-                                    <p><a href="mailto:admin@grandezaconstr.com" className="contact-link">admin@grandezaconstr.com</a></p>
+                                    <p><a href="mailto:info@grandezaconstr.com" className="contact-link">info@grandezaconstr.com</a></p>
                                 </div>
                             </div>
 

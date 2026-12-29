@@ -1,7 +1,7 @@
 // Sends website forms to the company inbox through FormSubmit (formsubmit.co).
 // The first message ever sent triggers an "Activate Form" email to this address;
 // once that link is clicked, every submission arrives as a normal email.
-export const FORM_INBOX = 'admin@grandezaconstr.com';
+export const FORM_INBOX = 'info@grandezaconstr.com';
 const ENDPOINT = `https://formsubmit.co/ajax/${FORM_INBOX}`;
 
 export async function sendForm(subject, fields, replyTo) {

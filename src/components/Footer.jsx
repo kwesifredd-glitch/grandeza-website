@@ -265,7 +265,7 @@ const Footer = () => {
                             </li>
                             <li style={{ marginBottom: '20px', display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
                                 <i className="fas fa-envelope" style={{ color: 'var(--primary-color)', fontSize: '1rem', marginTop: '3px' }}></i>
-                                <a href="mailto:admin@grandezaconstr.com" style={{
+                                <a href="mailto:info@grandezaconstr.com" style={{
                                     fontSize: '0.938rem',
                                     color: '#a0a0a0',
                                     transition: 'var(--transition)',
@@ -273,7 +273,7 @@ const Footer = () => {
                                 }}
                                     onMouseEnter={(e) => e.target.style.color = 'var(--primary-color)'}
                                     onMouseLeave={(e) => e.target.style.color = '#a0a0a0'}>
-                                    admin@grandezaconstr.com
+                                    info@grandezaconstr.com
                                 </a>
                             </li>
                         </ul>
