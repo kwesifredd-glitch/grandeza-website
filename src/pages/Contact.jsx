@@ -1,5 +1,6 @@
 import AntigravityShapes from '../components/AntigravityShapes';
-import { Linkedin, Facebook, Instagram, CheckCircle } from 'lucide-react';
+import { Linkedin, Facebook, Instagram, CheckCircle, MapPin, Phone, Mail } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import useSEO from '../hooks/useSEO';
 import { useState } from 'react';
 import { sendForm, FORM_INBOX } from '../utils/sendForm';
@@ -77,123 +78,111 @@ const Contact = () => {
             </section>
 
             {/* Contact Section */}
-            <section id="contact" className="section-padding">
-                <div className="container">
-                    <div className="contact-wrapper">
-                        <div className="contact-info">
-                            <h3 className="heading-md" style={{ marginBottom: '30px' }}>Contact Information</h3>
+            <section id="contact" className="contact-v2">
+                <div className="container contact-v2-grid">
+                    <div className="contact-v2-info">
+                        <span className="section-subtitle">CONTACT US</span>
+                        <h2 className="contact-v2-title">Let&rsquo;s build <span>together</span></h2>
+                        <p className="contact-v2-lead">Tell us about your project and our team will get back to you.</p>
 
-                            <div className="contact-info-item">
-                                <div className="icon-box"><i className="fas fa-map-marker-alt"></i></div>
+                        <div className="contact-v2-cards">
+                            <div className="contact-v2-card">
+                                <span className="contact-v2-badge"><MapPin size={20} strokeWidth={1.6} /></span>
                                 <div>
                                     <h4>Visit Us</h4>
                                     <p>AZ 317 Nuumo Larweh Street<br />Spintex, Accra, Ghana</p>
                                 </div>
                             </div>
-
-                            <div className="contact-info-item">
-                                <div className="icon-box"><i className="fas fa-phone-alt"></i></div>
+                            <a className="contact-v2-card" href="tel:+233249723920">
+                                <span className="contact-v2-badge"><Phone size={20} strokeWidth={1.6} /></span>
                                 <div>
                                     <h4>Call Us</h4>
-                                    <p><a href="tel:+233249723920" className="contact-link">+233 24 972 3920</a></p>
+                                    <p>+233 24 972 3920</p>
                                 </div>
-                            </div>
-
-                            <div className="contact-info-item">
-                                <div className="icon-box"><i className="fas fa-envelope"></i></div>
+                            </a>
+                            <a className="contact-v2-card" href="mailto:info@grandezaconstr.com">
+                                <span className="contact-v2-badge"><Mail size={20} strokeWidth={1.6} /></span>
                                 <div>
                                     <h4>Email Us</h4>
-                                    <p><a href="mailto:info@grandezaconstr.com" className="contact-link">info@grandezaconstr.com</a></p>
+                                    <p>info@grandezaconstr.com</p>
                                 </div>
-                            </div>
-
-                            <div className="social-icons" style={{ marginTop: '50px' }}>
-                                <a href="#"><Linkedin size={20} /></a>
-                                <a href="#"><Facebook size={20} /></a>
-                                <a href="#"><Instagram size={20} /></a>
-                            </div>
+                            </a>
                         </div>
 
-                        <div className="contact-form">
-                            <h3 className="heading-md" style={{ marginBottom: '30px' }}>Send a Message</h3>
-                            {status === 'sent' && (
-                                <div className="form-notice form-notice--ok" role="status">
-                                    <CheckCircle size={24} aria-hidden="true" />
-                                    <span>Thank you, your message has been sent. We will get back to you shortly.</span>
-                                </div>
-                            )}
-                            {status === 'error' && (
-                                <div className="form-notice form-notice--error" role="alert">
-                                    <span>Your message could not be sent. Please try again, or email <a href={`mailto:${FORM_INBOX}`}>{FORM_INBOX}</a> or call <a href="tel:+233249723920">+233 24 972 3920</a>.</span>
-                                </div>
-                            )}
-                            <form onSubmit={handleSubmit}>
-                                <input type="text" name="_honey" className="form-honey" tabIndex={-1} autoComplete="off" aria-hidden="true" value={honey} onChange={(e) => setHoney(e.target.value)} />
-                                <div className="form-group">
-                                    <input
-                                        type="text"
-                                        className="form-control"
-                                        placeholder="Your Name"
-                                        value={formData.name}
-                                        onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                                        required
-                                    />
-                                </div>
-                                <div className="form-group">
-                                    <input
-                                        type="email"
-                                        className="form-control"
-                                        placeholder="Your Email"
-                                        value={formData.email}
-                                        onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                                        required
-                                    />
-                                </div>
-                                <div className="form-group">
-                                    <input
-                                        type="tel"
-                                        className="form-control"
-                                        placeholder="Phone Number"
-                                        value={formData.phone}
-                                        onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                                    />
-                                </div>
-                                <div className="form-group">
-                                    <input
-                                        type="text"
-                                        className="form-control"
-                                        placeholder="Company Name (Optional)"
-                                        value={formData.company}
-                                        onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-                                    />
-                                </div>
-                                <div className="form-group">
-                                    <select
-                                        className="form-control"
-                                        value={formData.projectType}
-                                        onChange={(e) => setFormData({ ...formData, projectType: e.target.value })}
-                                    >
-                                        <option value="" disabled>Project Type</option>
-                                        <option value="building">Building Construction</option>
-                                        <option value="civil">Civil Engineering</option>
-                                        <option value="consultancy">Consultancy</option>
-                                        <option value="other">Other</option>
-                                    </select>
-                                </div>
-                                <div className="form-group">
-                                    <textarea
-                                        className="form-control"
-                                        placeholder="Project Details"
-                                        value={formData.details}
-                                        onChange={(e) => setFormData({ ...formData, details: e.target.value })}
-                                        required
-                                    ></textarea>
-                                </div>
-                                <button type="submit" className="btn btn-primary" style={{ width: '100%' }} disabled={status === 'sending'}>
-                                    {status === 'sending' ? 'Sending…' : 'Send Message'}
-                                </button>
-                            </form>
+                        <div className="contact-v2-social">
+                            <a href="#" aria-label="LinkedIn"><Linkedin size={18} /></a>
+                            <a href="#" aria-label="Facebook"><Facebook size={18} /></a>
+                            <a href="#" aria-label="Instagram"><Instagram size={18} /></a>
                         </div>
+                    </div>
+
+                    <div className="contact-v2-form">
+                        <h3>Send a Message</h3>
+                        {status === 'sent' && (
+                            <div className="form-notice form-notice--ok" role="status">
+                                <CheckCircle size={24} aria-hidden="true" />
+                                <span>Thank you, your message has been sent. We will get back to you shortly.</span>
+                            </div>
+                        )}
+                        {status === 'error' && (
+                            <div className="form-notice form-notice--error" role="alert">
+                                <span>Your message could not be sent. Please try again, or email <a href={`mailto:${FORM_INBOX}`}>{FORM_INBOX}</a> or call <a href="tel:+233249723920">+233 24 972 3920</a>.</span>
+                            </div>
+                        )}
+                        <form onSubmit={handleSubmit}>
+                            <input type="text" name="_honey" className="form-honey" tabIndex={-1} autoComplete="off" aria-hidden="true" value={honey} onChange={(e) => setHoney(e.target.value)} />
+
+                            <fieldset className="contact-v2-field">
+                                <legend>Project type</legend>
+                                <div className="contact-v2-pills">
+                                    {Object.entries(projectTypes).map(([value, label]) => (
+                                        <button
+                                            type="button"
+                                            key={value}
+                                            className={formData.projectType === value ? 'is-active' : ''}
+                                            aria-pressed={formData.projectType === value}
+                                            onClick={() => setFormData({ ...formData, projectType: formData.projectType === value ? '' : value })}
+                                        >
+                                            {label}
+                                        </button>
+                                    ))}
+                                </div>
+                            </fieldset>
+
+                            <div className="contact-v2-row">
+                                <label className="contact-v2-field">
+                                    <span>Your name</span>
+                                    <input type="text" className="form-control" autoComplete="name" value={formData.name}
+                                        onChange={(e) => setFormData({ ...formData, name: e.target.value })} required />
+                                </label>
+                                <label className="contact-v2-field">
+                                    <span>Company <em>(optional)</em></span>
+                                    <input type="text" className="form-control" autoComplete="organization" value={formData.company}
+                                        onChange={(e) => setFormData({ ...formData, company: e.target.value })} />
+                                </label>
+                            </div>
+                            <div className="contact-v2-row">
+                                <label className="contact-v2-field">
+                                    <span>Email</span>
+                                    <input type="email" className="form-control" autoComplete="email" value={formData.email}
+                                        onChange={(e) => setFormData({ ...formData, email: e.target.value })} required />
+                                </label>
+                                <label className="contact-v2-field">
+                                    <span>Phone or WhatsApp</span>
+                                    <input type="tel" className="form-control" autoComplete="tel" placeholder="+233 24 123 4567" value={formData.phone}
+                                        onChange={(e) => setFormData({ ...formData, phone: e.target.value })} />
+                                </label>
+                            </div>
+                            <label className="contact-v2-field">
+                                <span>Project details</span>
+                                <textarea className="form-control" value={formData.details}
+                                    onChange={(e) => setFormData({ ...formData, details: e.target.value })} required></textarea>
+                            </label>
+                            <p className="contact-v2-note">We will only use your details to reply to this enquiry. See our <Link to="/privacy">Privacy Policy</Link>.</p>
+                            <button type="submit" className="btn btn-primary contact-v2-submit" disabled={status === 'sending'}>
+                                {status === 'sending' ? 'Sending…' : 'Send Message'}
+                            </button>
+                        </form>
                     </div>
                 </div>
             </section>
