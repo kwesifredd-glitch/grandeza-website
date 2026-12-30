@@ -87,7 +87,7 @@ const About = () => {
             </section>
 
             {/* Expertise Section */}
-            <section className="section-padding" style={{ backgroundColor: 'var(--secondary-color)', color: 'var(--white)' }}>
+            <section className="section-padding about-expertise" style={{ color: 'var(--white)' }}>
                 <div className="container text-center">
                     <h2 className="heading-lg" style={{ color: 'var(--white)', marginBottom: '25px' }}>
                         Expertise, discipline and precision
