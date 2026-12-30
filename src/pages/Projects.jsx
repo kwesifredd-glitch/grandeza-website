@@ -4,6 +4,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { MapPin, Calendar, Search, X } from 'lucide-react';
 import { projectsData } from '../data/projectsData';
 import useSEO from '../hooks/useSEO';
+import { PAGES } from '../data/seo';
 
 const normalize = (text) => (text || '').toString().normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
@@ -29,11 +30,9 @@ const Projects = () => {
     }, [query]);
 
     useSEO({
-        title: 'Our Projects',
-        description: 'Browse Grandeza Construction’s portfolio of completed and ongoing projects across Ghana — residential, commercial, government, community, civil, and healthcare infrastructure.',
+        ...PAGES['/projects'],
         canonicalPath: '/projects',
         keywords: 'construction projects Ghana, building portfolio Ghana, civil engineering projects, completed projects Accra',
-        image: 'https://www.grandezaconstr.com/images/Home-banner.jpg',
     });
 
     return (

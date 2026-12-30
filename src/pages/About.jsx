@@ -2,16 +2,15 @@ import AntigravityShapes from '../components/AntigravityShapes';
 import { Link } from 'react-router-dom';
 import { CheckCircle } from 'lucide-react';
 import useSEO from '../hooks/useSEO';
+import { PAGES } from '../data/seo';
 import FilmPlayer from '../components/FilmPlayer';
 import PhotoSlideshow from '../components/PhotoSlideshow';
 
 const About = () => {
     useSEO({
-        title: 'About Us',
-        description: 'Learn about Grandeza Construction Limited — our mission, vision, values, leadership team, and our decade of delivering quality construction and civil engineering projects across Ghana.',
+        ...PAGES['/about'],
         canonicalPath: '/about',
         keywords: 'about Grandeza Construction, construction company Ghana, civil engineering team, managing director Ghana',
-        image: 'https://www.grandezaconstr.com/images/grandeza-about-hero.jpg',
     });
 
     return (

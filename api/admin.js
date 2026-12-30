@@ -11,7 +11,6 @@
 //   GITHUB_REPO (default kwesifredd-glitch/grandeza-website)
 //   GITHUB_BRANCH (default main), DRAFT_BRANCH (default dashboard-drafts)
 
-/* global process, Buffer */
 import crypto from 'node:crypto';
 
 const REPO = process.env.GITHUB_REPO || 'kwesifredd-glitch/grandeza-website';
@@ -34,6 +33,7 @@ function send(res, status, body) {
     res.setHeader('Content-Type', 'application/json; charset=utf-8');
     res.setHeader('Cache-Control', 'no-store');
     res.setHeader('X-Robots-Tag', 'noindex');
+    res.setHeader('X-Content-Type-Options', 'nosniff');
     res.end(JSON.stringify(body));
 }
 
@@ -81,6 +81,35 @@ function passwordMatches(given) {
 }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// Slow down password guessing: after too many wrong passwords from one address,
+// refuse sign-in for a while. Kept in memory, so it is per server instance; the
+// delay on every wrong password still applies everywhere.
+const LOGIN_WINDOW_MS = 15 * 60 * 1000;
+const LOGIN_MAX_FAILS = 8;
+const failedLogins = new Map();
+
+function clientIp(req) {
+    // Vercel sets x-real-ip to the visitor's address; it cannot be spoofed by the client.
+    const real = String(req.headers['x-real-ip'] || '').trim();
+    const fwd = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim();
+    return real || fwd || req.socket?.remoteAddress || 'unknown';
+}
+
+function loginBlocked(ip) {
+    const entry = failedLogins.get(ip);
+    if (!entry) return false;
+    if (Date.now() - entry.first > LOGIN_WINDOW_MS) { failedLogins.delete(ip); return false; }
+    return entry.count >= LOGIN_MAX_FAILS;
+}
+
+function recordFailedLogin(ip) {
+    const now = Date.now();
+    const entry = failedLogins.get(ip);
+    if (!entry || now - entry.first > LOGIN_WINDOW_MS) failedLogins.set(ip, { first: now, count: 1 });
+    else entry.count += 1;
+    if (failedLogins.size > 5000) failedLogins.clear();
+}
 
 /* ---------------- GitHub ---------------- */
 
@@ -246,6 +275,16 @@ function imageKind(buffer) {
 }
 
 async function readBody(req) {
+    try {
+        const body = await parseBody(req);
+        if (!body || typeof body !== 'object' || Array.isArray(body)) throw new Error('not an object');
+        return body;
+    } catch {
+        throw new HttpError(400, 'The request could not be read.');
+    }
+}
+
+async function parseBody(req) {
     if (req.body !== undefined) {
         if (typeof req.body === 'string') return JSON.parse(req.body || '{}');
         if (Buffer.isBuffer(req.body)) return JSON.parse(req.body.toString('utf8') || '{}');
@@ -273,10 +312,14 @@ const actions = {
 
     async login(req, res, body) {
         if (!configured()) throw new HttpError(503, 'The dashboard is not set up yet. Add ADMIN_PASSWORD and GITHUB_TOKEN in Vercel.');
+        const ip = clientIp(req);
+        if (loginBlocked(ip)) throw new HttpError(429, 'Too many wrong passwords. Wait 15 minutes and try again.');
         if (!passwordMatches(body.password)) {
+            recordFailedLogin(ip);
             await sleep(900);
             throw new HttpError(401, 'That password is not right.');
         }
+        failedLogins.delete(ip);
         setSessionCookie(req, res, newSession(), SESSION_HOURS * 3600);
         return { loggedIn: true };
     },
@@ -300,6 +343,7 @@ const actions = {
         res.statusCode = 200;
         res.setHeader('Content-Type', kind === 'jpg' ? 'image/jpeg' : `image/${kind}`);
         res.setHeader('Cache-Control', 'private, max-age=300');
+        res.setHeader('X-Content-Type-Options', 'nosniff');
         res.end(r.buffer);
         return undefined;
     },
@@ -344,9 +388,10 @@ const actions = {
     async remove(req, res, body) {
         await syncDrafts();
         const projects = await readProjects(DRAFT);
-        const project = projects.find((p) => p.id === body.id);
+        const id = String(body.id || '');
+        const project = projects.find((p) => p.id === id);
         if (!project) throw new HttpError(404, 'That project no longer exists.');
-        await commitToDrafts(projects.filter((p) => p.id !== body.id), [], `Dashboard: delete "${project.title}"`);
+        await commitToDrafts(projects.filter((p) => p.id !== id), [], `Dashboard: delete "${project.title}"`);
         return stateResponse();
     },
 
@@ -379,7 +424,7 @@ const POST_ACTIONS = new Set(['login', 'logout', 'upload', 'save', 'remove', 'pu
 export default async function handler(req, res) {
     try {
         const action = new URL(req.url, 'http://x').searchParams.get('a') || 'session';
-        const fn = actions[action];
+        const fn = Object.hasOwn(actions, action) ? actions[action] : null;
         if (!fn) throw new HttpError(404, 'Unknown action.');
         const wantsPost = POST_ACTIONS.has(action);
         if (wantsPost && req.method !== 'POST') throw new HttpError(405, 'Use POST.');

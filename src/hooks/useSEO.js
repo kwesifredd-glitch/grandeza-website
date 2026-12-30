@@ -1,8 +1,8 @@
 import { useEffect } from 'react';
 
-const SITE_URL = 'https://www.grandezaconstr.com';
+import { SITE_URL, SITE_NAME } from '../data/seo';
+
 const DEFAULT_IMAGE = `${SITE_URL}/images/Home-banner.jpg`;
-const SITE_NAME = 'Grandeza Construction Limited';
 const TWITTER_HANDLE = '@GrandezaGhana';
 
 /**

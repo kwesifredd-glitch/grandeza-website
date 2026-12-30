@@ -4,6 +4,7 @@ import { MapPin, Calendar, Clock, ChevronRight } from 'lucide-react';
 import { getProjectById } from '../data/projectsData';
 import AntigravityShapes from '../components/AntigravityShapes';
 import useSEO from '../hooks/useSEO';
+import { projectSeo } from '../data/seo';
 
 const ProjectDetail = () => {
     const { id } = useParams();
@@ -12,12 +13,8 @@ const ProjectDetail = () => {
 
     // Dynamic SEO per project
     useSEO({
-        title: project ? project.title : 'Project',
-        description: project
-            ? `${project.title} — ${project.location}. ${project.description ? project.description.slice(0, 130) : 'A quality construction project by Grandeza Construction Limited in Ghana.'}`
-            : 'Project details — Grandeza Construction Limited.',
+        ...(project ? projectSeo(project) : { title: 'Project', description: 'Project details — Grandeza Construction Limited.' }),
         canonicalPath: `/projects/${id}`,
-        image: project ? `https://www.grandezaconstr.com${encodeURI(project.mainImage)}` : undefined,
         keywords: project ? `${project.title}, construction Ghana, ${project.category}, Grandeza project` : 'construction project Ghana',
     });
 

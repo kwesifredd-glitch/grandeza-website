@@ -12,10 +12,7 @@
   <link rel="shortcut icon" href="/favicon.ico" />
 
   <!-- ── Security Meta Headers ─────────────────────────────────────── -->
-  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
-  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()" />
 
   <!-- ── Primary SEO ───────────────────────────────────────────────── -->
   <title>Grandeza Construction Limited | We Build Your Dream</title>
@@ -91,10 +88,11 @@
     "logo": "https://www.grandezaconstr.com/images/Grandeza-logo-landscape-white.png",
     "image": "https://www.grandezaconstr.com/images/Home-banner.jpg",
     "description": "Premier building and civil engineering firm in Ghana, dedicated to excellence, innovation, and national development through quality infrastructure.",
-    "telephone": "",
+    "telephone": "+233249723920",
     "email": "info@grandezaconstr.com",
     "address": {
       "@type": "PostalAddress",
+      "streetAddress": "AZ 317 Nuumo Larweh Street, Spintex",
       "addressCountry": "GH",
       "addressLocality": "Accra",
       "addressRegion": "Greater Accra Region"
@@ -121,8 +119,11 @@
     "url": "https://www.grandezaconstr.com",
     "image": "https://www.grandezaconstr.com/images/Home-banner.jpg",
     "priceRange": "$$",
+    "telephone": "+233249723920",
+    "email": "info@grandezaconstr.com",
     "address": {
       "@type": "PostalAddress",
+      "streetAddress": "AZ 317 Nuumo Larweh Street, Spintex",
       "addressCountry": "GH",
       "addressLocality": "Accra",
       "addressRegion": "Greater Accra Region"
@@ -143,25 +144,7 @@
     <img class="splash-word" src="/images/splash/word.png" alt="" width="420" height="73" />
     <div class="splash-bar"><span></span></div>
   </div>
-  <script>
-    (function () {
-      var el = document.getElementById('splash');
-      if (!el) return;
-      if (location.pathname.indexOf('/admin') === 0) { el.remove(); return; }
-      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var minTime = reduce ? 400 : 1900, start = Date.now(), done = false;
-      function hide() {
-        if (done) return; done = true;
-        var wait = Math.max(0, minTime - (Date.now() - start));
-        setTimeout(function () {
-          el.classList.add('splash-done');
-          setTimeout(function () { el.remove(); }, 650);
-        }, wait);
-      }
-      if (document.readyState === 'complete') hide(); else window.addEventListener('load', hide);
-      setTimeout(hide, 6000);
-    })();
-  </script>
+  <script src="/splash.js"></script>
   <div id="root"></div>
   <script type="module" src="/src/main.jsx"></script>
 </body>

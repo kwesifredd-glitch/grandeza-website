@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle, Building2, Route, DraftingCompass, ClipboardList, HardHat, Handshake, Download, FileText } from 'lucide-react';
 import { useRef } from 'react';
 import useSEO from '../hooks/useSEO';
+import { PAGES } from '../data/seo';
 import useCardMotion from '../hooks/useCardMotion';
 
 const services = [
@@ -60,11 +61,9 @@ const Services = () => {
     const gridRef = useRef(null);
     useCardMotion(gridRef);
     useSEO({
-        title: 'Our Services',
-        description: 'Explore Grandeza Construction’s full range of services: building construction, civil engineering, project management, road works, and infrastructure development across Ghana.',
+        ...PAGES['/services'],
         canonicalPath: '/services',
         keywords: 'construction services Ghana, civil engineering services, building contractor, road construction Ghana, infrastructure services',
-        image: 'https://www.grandezaconstr.com/images/grandeza-site-engineers.jpg',
     });
 
     return (

@@ -1,13 +1,12 @@
 import AntigravityShapes from '../components/AntigravityShapes';
 import useSEO from '../hooks/useSEO';
+import { PAGES } from '../data/seo';
 
 const Blog = () => {
     useSEO({
-        title: 'Blog & News',
-        description: 'Stay updated with the latest news, insights, and industry updates from Grandeza Construction Limited — Ghana’s leading construction and civil engineering firm.',
+        ...PAGES['/blog'],
         canonicalPath: '/blog',
         keywords: 'construction news Ghana, civil engineering blog, Grandeza news, building industry Ghana',
-        image: 'https://www.grandezaconstr.com/images/grandeza-site-engineers.jpg',
     });
 
     const posts = [

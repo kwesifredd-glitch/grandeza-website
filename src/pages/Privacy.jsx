@@ -1,11 +1,11 @@
 import { Link } from 'react-router-dom';
 import LegalPage from '../components/LegalPage';
 import useSEO from '../hooks/useSEO';
+import { PAGES } from '../data/seo';
 
 const Privacy = () => {
     useSEO({
-        title: 'Privacy Policy',
-        description: 'How Grandeza Construction Limited collects, uses and protects the personal information you share through our website.',
+        ...PAGES['/privacy'],
         canonicalPath: '/privacy',
     });
 

@@ -2,16 +2,15 @@ import AntigravityShapes from '../components/AntigravityShapes';
 import { Linkedin, Facebook, Instagram, CheckCircle, MapPin, Phone, Mail } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import useSEO from '../hooks/useSEO';
+import { PAGES } from '../data/seo';
 import { useState } from 'react';
 import { sendForm, FORM_INBOX } from '../utils/sendForm';
 
 const Contact = () => {
     useSEO({
-        title: 'Contact Us',
-        description: 'Get in touch with Grandeza Construction Limited. Reach out to discuss your next building or civil engineering project in Ghana. We’re ready to bring your vision to life.',
+        ...PAGES['/contact'],
         canonicalPath: '/contact',
         keywords: 'contact Grandeza Construction, construction company contact Ghana, hire contractor Ghana, construction quote Ghana',
-        image: 'https://www.grandezaconstr.com/images/grandeza-engineers-team.jpg',
     });
 
     const [formData, setFormData] = useState({

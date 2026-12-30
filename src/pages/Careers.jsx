@@ -1,5 +1,6 @@
 import AntigravityShapes from '../components/AntigravityShapes';
 import useSEO from '../hooks/useSEO';
+import { PAGES } from '../data/seo';
 
 const WHATSAPP_NUMBER = '233548330807';
 const CAREERS_EMAIL = 'info@grandezaconstr.com';
@@ -19,11 +20,9 @@ const emailLink = (role) =>
 
 const Careers = () => {
     useSEO({
-        title: 'Careers',
-        description: 'Join Grandeza Construction Limited — Ghana’s premier building and civil engineering firm. Explore career opportunities and build your future with our expert team.',
+        ...PAGES['/careers'],
         canonicalPath: '/careers',
         keywords: 'construction jobs Ghana, civil engineering careers, Grandeza careers, building contractor jobs Accra',
-        image: 'https://www.grandezaconstr.com/images/grandeza-team-site.jpg',
     });
 
     return (

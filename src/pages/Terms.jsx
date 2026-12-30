@@ -1,11 +1,11 @@
 import { Link } from 'react-router-dom';
 import LegalPage from '../components/LegalPage';
 import useSEO from '../hooks/useSEO';
+import { PAGES } from '../data/seo';
 
 const Terms = () => {
     useSEO({
-        title: 'Terms of Use',
-        description: 'The terms that apply when you use the Grandeza Construction Limited website.',
+        ...PAGES['/terms'],
         canonicalPath: '/terms',
     });
 

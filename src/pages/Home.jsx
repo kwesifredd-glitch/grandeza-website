@@ -7,6 +7,7 @@ import { getProjectById } from '../data/projectsData';
 // Featured on the home page, in this order
 const FEATURED_PROJECT_IDS = ['damongo-palace', 'corporate-office', 'seed-of-life-fertility-center'];
 import useSEO from '../hooks/useSEO';
+import { PAGES } from '../data/seo';
 import PhotoSlideshow from '../components/PhotoSlideshow';
 
 const slides = [
@@ -18,11 +19,9 @@ const slides = [
 
 const Home = () => {
     useSEO({
-        title: 'We Build Your Dream',
-        description: 'Grandeza Construction Limited is a premier building and civil engineering firm in Ghana, delivering excellence, innovation, and quality infrastructure for national development.',
+        ...PAGES['/'],
         canonicalPath: '/',
         keywords: 'construction company Ghana, civil engineering Ghana, building contractor Accra, infrastructure Ghana',
-        image: 'https://www.grandezaconstr.com/images/Home-banner.jpg',
     });
 
     const [currentSlide, setCurrentSlide] = useState(0);
