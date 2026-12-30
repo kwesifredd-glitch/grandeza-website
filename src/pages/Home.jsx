@@ -318,7 +318,7 @@ const Home = () => {
             </section>
 
             {/* CTA Section */}
-            <section className="section-padding" style={{ backgroundColor: 'var(--primary-color)', color: 'var(--white)', textAlign: 'center' }}>
+            <section className="section-padding cta-cladding" style={{ color: 'var(--white)', textAlign: 'center' }}>
                 <div className="container">
                     <div style={{ maxWidth: '800px', margin: '0 auto' }}>
                         <h2 className="heading-lg" style={{ color: 'var(--white)', marginBottom: '25px' }}>Ready to Start Your Construction Project?</h2>

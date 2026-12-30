@@ -2603,3 +2603,7 @@ a.contact-v2-card:hover { transform: translateY(-2px); border-color: rgba(226,10
   .cta-crane-inner { justify-content: center; padding-top: 190px; padding-bottom: 70px; }
   .cta-crane-text { width: 100%; }
 }
+
+/* Home CTA: orange cladding photo background */
+.cta-cladding { background-color: var(--primary-color); background-image: url(/images/cta-cladding-banner.jpg);
+  background-size: cover; background-position: center; background-repeat: no-repeat; }
