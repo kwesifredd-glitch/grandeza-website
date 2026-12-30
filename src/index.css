@@ -2589,3 +2589,17 @@ a.contact-v2-card:hover { transform: translateY(-2px); border-color: rgba(226,10
   background-size: cover; background-position: center center; background-repeat: no-repeat; }
 .about-expertise p { max-width: 820px !important; }
 @media (max-width: 768px) { .about-expertise { background-position: 20% center; } }
+
+/* Projects CTA: plain orange band with a crane cutout standing on it.
+   The crane's top rises above the band into the white section above. */
+.cta-crane { position: relative; background: var(--primary-color); margin-top: 160px; }
+.cta-crane-img { position: absolute; left: clamp(0px, 4vw, 80px); bottom: 0; height: calc(100% + 160px);
+  width: auto; max-width: none; pointer-events: none; user-select: none; }
+.cta-crane-inner { position: relative; display: flex; justify-content: flex-end; padding-top: 110px; padding-bottom: 110px; }
+.cta-crane-text { width: min(640px, 56%); }
+@media (max-width: 900px) {
+  .cta-crane { margin-top: 90px; }
+  .cta-crane-img { left: 12px; top: -90px; bottom: auto; height: 250px; }
+  .cta-crane-inner { justify-content: center; padding-top: 190px; padding-bottom: 70px; }
+  .cta-crane-text { width: 100%; }
+}

@@ -118,13 +118,10 @@ const Projects = () => {
             </section>
 
             {/* CTA Section */}
-            <section className="section-padding pattern-orange" style={{
-                backgroundColor: 'var(--primary-color)',
-                color: 'var(--white)',
-                textAlign: 'center'
-            }}>
-                <div className="container">
-                    <div style={{ maxWidth: '800px', margin: '0 auto' }}>
+            <section className="cta-crane" style={{ color: 'var(--white)', textAlign: 'center' }}>
+                <img className="cta-crane-img" src="/images/cta-crane.webp" alt="" aria-hidden="true" width="900" height="919" loading="lazy" decoding="async" />
+                <div className="container cta-crane-inner">
+                    <div className="cta-crane-text">
                         <h2 className="heading-lg" style={{ color: 'var(--white)', marginBottom: '25px' }}>
                             Ready to Start Your Project?
                         </h2>
