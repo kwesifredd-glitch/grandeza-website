@@ -29,8 +29,8 @@ const Careers = () => {
     return (
         <>
             {/* Page Header */}
-            <section className="hero hero-page" style={{
-                background: 'linear-gradient(rgba(19, 36, 66, 0.85), rgba(19, 36, 66, 0.85)), url(/images/grandeza-team-site.jpg)',
+            <section className="hero hero-page careers-hero" style={{
+                background: 'linear-gradient(rgba(19, 36, 66, 0.62), rgba(19, 36, 66, 0.62)), url(/images/careers-hero-engineer.jpg)',
                 backgroundSize: 'cover',
                 backgroundPosition: 'center'
             }}>

@@ -2607,3 +2607,12 @@ a.contact-v2-card:hover { transform: translateY(-2px); border-color: rgba(226,10
 /* Home CTA: orange cladding photo background */
 .cta-cladding { background-color: var(--primary-color); background-image: url(/images/cta-cladding-banner.jpg);
   background-size: cover; background-position: center; background-repeat: no-repeat; }
+
+/* Careers hero: on wide screens show the photo larger, anchored left,
+   so the engineer stands to the right of the centred headline */
+@media (min-width: 1000px) {
+  .careers-hero { background-size: auto 130% !important; background-position: 0% 8% !important; }
+}
+@media (min-width: 1300px) {
+  .careers-hero { background-size: auto 150% !important; }
+}
