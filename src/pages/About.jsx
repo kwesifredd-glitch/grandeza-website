@@ -18,9 +18,9 @@ const About = () => {
         <>
             {/* Page Header */}
             <section className="hero hero-page" style={{
-                background: 'linear-gradient(rgba(19, 36, 66, 0.85), rgba(19, 36, 66, 0.85)), url(/images/grandeza-about-hero.jpg)',
+                background: 'linear-gradient(rgba(19, 36, 66, 0.68), rgba(19, 36, 66, 0.68)), url(/images/about-hero-team.jpg)',
                 backgroundSize: 'cover',
-                backgroundPosition: 'center'
+                backgroundPosition: 'center 30%'
             }}>
                 <AntigravityShapes />
                 <div className="container text-center">
