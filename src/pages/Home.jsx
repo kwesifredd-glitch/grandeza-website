@@ -1,6 +1,6 @@
 import AntigravityShapes from '../components/AntigravityShapes';
 import { Link } from 'react-router-dom';
-import { ArrowRight, CheckCircle } from 'lucide-react';
+import { CheckCircle, Phone } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import { getProjectById } from '../data/projectsData';
 
@@ -96,12 +96,12 @@ const Home = () => {
                             Building Visions,<br /> Creating Reality
                         </h1>
                         <p className="text-lead" style={{ maxWidth: '600px', color: 'rgba(255,255,255,0.9)' }}>
-                            Grandeza Construction delivers excellence in every project, from residential developments to major infrastructure. We build with precision, passion, and integrity.
+                            We deliver excellence in every project, from residential developments to major infrastructure.
                         </p>
-                        <div style={{ display: 'flex', gap: '20px', flexWrap: 'wrap' }}>
-                            <Link to="/contact" className="btn btn-primary" style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                                Get a Quote <ArrowRight size={20} />
-                            </Link>
+                        <div className="hero-actions" style={{ display: 'flex', gap: '20px', flexWrap: 'wrap' }}>
+                            <a href="tel:+233249723920" className="btn btn-primary" style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                                <Phone size={18} aria-hidden="true" /> Call Us
+                            </a>
                             <Link to="/projects" className="btn btn-outline" style={{ display: 'flex', alignItems: 'center', gap: '10px', borderColor: 'var(--white)', color: 'var(--white)' }}>
                                 Our Projects
                             </Link>

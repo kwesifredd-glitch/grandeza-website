@@ -2616,3 +2616,10 @@ a.contact-v2-card:hover { transform: translateY(-2px); border-color: rgba(226,10
 @media (min-width: 1300px) {
   .careers-hero { background-size: auto 150% !important; }
 }
+
+/* Home hero buttons: compact, side by side, also on phones */
+.hero-actions .btn { padding: 13px 28px; justify-content: center; }
+@media (max-width: 576px) {
+  .hero-actions { gap: 12px !important; flex-wrap: nowrap !important; }
+  .hero-actions .btn { width: auto; flex: 0 1 auto; padding: 12px 20px; font-size: 0.78rem; letter-spacing: 1.2px; white-space: nowrap; }
+}
