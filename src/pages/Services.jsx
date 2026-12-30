@@ -71,7 +71,7 @@ const Services = () => {
         <>
             {/* Page Header */}
             <section className="hero hero-page" style={{
-                background: 'linear-gradient(rgba(19, 36, 66, 0.85), rgba(19, 36, 66, 0.85)), url(/images/grandeza-site-engineers.jpg)',
+                background: 'linear-gradient(rgba(19, 36, 66, 0.65), rgba(19, 36, 66, 0.65)), url(/images/services-hero-sunset.jpg)',
                 backgroundSize: 'cover',
                 backgroundPosition: 'center'
             }}>
