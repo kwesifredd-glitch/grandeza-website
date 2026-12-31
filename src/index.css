@@ -2623,3 +2623,28 @@ a.contact-v2-card:hover { transform: translateY(-2px); border-color: rgba(226,10
   .hero-actions { gap: 12px !important; flex-wrap: nowrap !important; }
   .hero-actions .btn { width: auto; flex: 0 1 auto; padding: 12px 20px; font-size: 0.78rem; letter-spacing: 1.2px; white-space: nowrap; }
 }
+
+/* Home stats: orange crane banner, numbers split by thin white lines */
+.stats-section.stats-banner {
+  background: var(--primary-color) url(/images/stats-crane-banner.jpg) center / cover no-repeat;
+  padding: 70px 0;
+}
+.stats-section.stats-banner::before { display: none; }
+.stats-banner .stats-grid { gap: 0; }
+.stats-banner .stat-item { padding: 6px 20px; border-right: 1px solid rgba(255, 255, 255, 0.75); }
+.stats-banner .stat-item:last-child { border-right: 0; }
+.stats-banner .stat-item h2 { color: var(--white); }
+.stats-banner .stat-item p { color: var(--white); }
+@media (max-width: 768px) {
+  .stats-section.stats-banner { padding: 44px 0; background-position: 30% center; }
+  .stats-banner .stats-grid { grid-template-columns: 1fr 1fr; row-gap: 28px; }
+  .stats-banner .stat-item:nth-child(2n) { border-right: 0; }
+  .stats-banner .stat-item h2 { font-size: 2.2rem; }
+  .stats-banner .stat-item p { font-size: 0.72rem; letter-spacing: 1px; }
+}
+
+/* Home process: sunset excavator photo with a lighter navy tint */
+.process-section { background-image: url(/images/process-excavator-sunset.jpg); background-position: center 40%; }
+.process-section.glass-section::after {
+  background: linear-gradient(rgba(19, 36, 66, 0.25), rgba(19, 36, 66, 0.5));
+}

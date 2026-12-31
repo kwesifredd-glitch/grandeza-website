@@ -141,7 +141,7 @@ const Home = () => {
             </section>
 
             {/* Stats Section */}
-            <section className="stats-section glass-section">
+            <section className="stats-section stats-banner">
                 <div className="container">
                     <div className="stats-grid">
                         <div className="stat-item">
