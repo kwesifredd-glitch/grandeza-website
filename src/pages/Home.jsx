@@ -9,6 +9,7 @@ const FEATURED_PROJECT_IDS = ['damongo-palace', 'corporate-office', 'seed-of-lif
 import useSEO from '../hooks/useSEO';
 import { PAGES } from '../data/seo';
 import PhotoSlideshow from '../components/PhotoSlideshow';
+import CountUp from '../components/CountUp';
 
 const slides = [
     '/images/Home-banner.jpg',
@@ -145,19 +146,19 @@ const Home = () => {
                 <div className="container">
                     <div className="stats-grid">
                         <div className="stat-item">
-                            <h2>10+</h2>
+                            <h2><CountUp end={10} suffix="+" /></h2>
                             <p>Years Combined Experience</p>
                         </div>
                         <div className="stat-item">
-                            <h2>120+</h2>
+                            <h2><CountUp end={120} suffix="+" /></h2>
                             <p>Projects Completed</p>
                         </div>
                         <div className="stat-item">
-                            <h2>98%</h2>
+                            <h2><CountUp end={98} suffix="%" /></h2>
                             <p>Client Satisfaction</p>
                         </div>
                         <div className="stat-item">
-                            <h2>50+</h2>
+                            <h2><CountUp end={50} suffix="+" /></h2>
                             <p>Expert Team Members</p>
                         </div>
                     </div>
