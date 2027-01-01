@@ -1,5 +1,124 @@
 [
   {
+    "id": "private-residence-damongo",
+    "category": "Project",
+    "title": "Private Residence - Damongo",
+    "shortDescription": "A two-storey private residence built around a central courtyard",
+    "location": "Damongo, Savannah Region",
+    "mainImage": "/images/projects/private-residence-damongo/private-residence-damongo-1.jpg",
+    "gallery": [
+      "/images/projects/private-residence-damongo/private-residence-damongo-1.jpg",
+      "/images/projects/private-residence-damongo/private-residence-damongo-2.jpg",
+      "/images/projects/private-residence-damongo/private-residence-damongo-3.jpg",
+      "/images/projects/private-residence-damongo/private-residence-damongo-4.jpg",
+      "/images/projects/private-residence-damongo/private-residence-damongo-5.jpg",
+      "/images/projects/private-residence-damongo/private-residence-damongo-6.jpg"
+    ],
+    "description": "A two-storey private residence in Damongo, arranged around an open central courtyard. Balconies with steel railings run along the upper floor, and the building is finished with a pitched tiled roof and a paved forecourt.",
+    "scope": [
+      "Foundations and reinforced concrete frame",
+      "Blockwork walls and plastering",
+      "Upper-floor balconies and railings",
+      "Pitched roof and finishes",
+      "Paved forecourt"
+    ]
+  },
+  {
+    "id": "wewire-office-renovation",
+    "category": "Project",
+    "title": "Renovation & Expansion of WeWire Office",
+    "shortDescription": "Renovation and expansion of the WeWire office building",
+    "location": "Ghana",
+    "client": "WeWire",
+    "mainImage": "/images/projects/wewire-office-renovation/wewire-office-renovation-1.jpg",
+    "gallery": [
+      "/images/projects/wewire-office-renovation/wewire-office-renovation-1.jpg",
+      "/images/projects/wewire-office-renovation/wewire-office-renovation-2.jpg",
+      "/images/projects/wewire-office-renovation/wewire-office-renovation-3.jpg",
+      "/images/projects/wewire-office-renovation/wewire-office-renovation-4.jpg",
+      "/images/projects/wewire-office-renovation/wewire-office-renovation-5.jpg"
+    ],
+    "description": "Grandeza renovated and expanded the WeWire office. The works extended the existing building and gave it a new two-storey frontage with a glazed balcony, along with refurbished open-plan office interiors.",
+    "scope": [
+      "Structural extension and blockwork",
+      "Scaffolding and facade works",
+      "Glazed balcony and frontage",
+      "Interior refurbishment"
+    ]
+  },
+  {
+    "id": "lordina-foundation-jema",
+    "category": "Project",
+    "title": "The Lordina Foundation - Jema",
+    "shortDescription": "A new single-storey facility for The Lordina Foundation in Jema",
+    "location": "Jema, Bono East Region",
+    "client": "The Lordina Foundation",
+    "year": "In progress",
+    "mainImage": "/images/projects/lordina-foundation-jema/lordina-foundation-jema-1.jpg",
+    "gallery": [
+      "/images/projects/lordina-foundation-jema/lordina-foundation-jema-1.jpg",
+      "/images/projects/lordina-foundation-jema/lordina-foundation-jema-2.jpg",
+      "/images/projects/lordina-foundation-jema/lordina-foundation-jema-3.jpg",
+      "/images/projects/lordina-foundation-jema/lordina-foundation-jema-4.jpg",
+      "/images/projects/lordina-foundation-jema/lordina-foundation-jema-5.jpg"
+    ],
+    "description": "A new single-storey facility financed by The Lordina Foundation in Jema. Blockwork walls are up across the full footprint of the building. Construction is under way.",
+    "scope": [
+      "Site clearing and setting out",
+      "Foundations and floor slab",
+      "Blockwork walls"
+    ]
+  },
+  {
+    "id": "lordina-foundation-salaga-north",
+    "category": "Project",
+    "title": "The Lordina Foundation - Salaga North",
+    "shortDescription": "A new single-storey facility for The Lordina Foundation in Salaga North",
+    "location": "Salaga, Savannah Region",
+    "client": "The Lordina Foundation",
+    "year": "In progress",
+    "mainImage": "/images/projects/lordina-foundation-salaga-north/lordina-foundation-salaga-north-1.jpg",
+    "gallery": [
+      "/images/projects/lordina-foundation-salaga-north/lordina-foundation-salaga-north-1.jpg",
+      "/images/projects/lordina-foundation-salaga-north/lordina-foundation-salaga-north-2.jpg",
+      "/images/projects/lordina-foundation-salaga-north/lordina-foundation-salaga-north-3.jpg",
+      "/images/projects/lordina-foundation-salaga-north/lordina-foundation-salaga-north-4.jpg",
+      "/images/projects/lordina-foundation-salaga-north/lordina-foundation-salaga-north-5.jpg",
+      "/images/projects/lordina-foundation-salaga-north/lordina-foundation-salaga-north-6.jpg",
+      "/images/projects/lordina-foundation-salaga-north/lordina-foundation-salaga-north-7.jpg"
+    ],
+    "description": "A new single-storey facility financed by The Lordina Foundation in Salaga North. The foundations are complete and blockwork walls are rising across the site. Construction is under way.",
+    "scope": [
+      "Site clearing and setting out",
+      "Foundations and floor slab",
+      "Blockwork walls"
+    ]
+  },
+  {
+    "id": "lukeman-bamba-central-mosque-tamale",
+    "category": "Project",
+    "title": "The Lukeman Bamba Central Mosque - Tamale",
+    "shortDescription": "A two-storey central mosque for the Tamale community",
+    "location": "Tamale, Northern Region",
+    "year": "In progress",
+    "mainImage": "/images/projects/lukeman-bamba-central-mosque-tamale/lukeman-bamba-central-mosque-tamale-1.jpg",
+    "gallery": [
+      "/images/projects/lukeman-bamba-central-mosque-tamale/lukeman-bamba-central-mosque-tamale-1.jpg",
+      "/images/projects/lukeman-bamba-central-mosque-tamale/lukeman-bamba-central-mosque-tamale-2.jpg",
+      "/images/projects/lukeman-bamba-central-mosque-tamale/lukeman-bamba-central-mosque-tamale-3.jpg",
+      "/images/projects/lukeman-bamba-central-mosque-tamale/lukeman-bamba-central-mosque-tamale-4.jpg",
+      "/images/projects/lukeman-bamba-central-mosque-tamale/lukeman-bamba-central-mosque-tamale-5.jpg",
+      "/images/projects/lukeman-bamba-central-mosque-tamale/lukeman-bamba-central-mosque-tamale-6.jpg"
+    ],
+    "description": "The Lukeman Bamba Central Mosque is a two-storey building in Tamale with arched openings along its walls. The reinforced concrete frame and upper floor are in place, and work on the roof is in progress. Construction is under way.",
+    "scope": [
+      "Foundations and reinforced concrete frame",
+      "Blockwork walls with arched openings",
+      "Upper floor slab",
+      "Roof structure"
+    ]
+  },
+  {
     "id": "anyima-health-centre",
     "category": "Project",
     "title": "Anyima Health Centre - The Lordina Foundation",
@@ -135,8 +254,11 @@
     "shortDescription": "A pavilion structure set within a landscaped residential compound",
     "location": "Ghana",
     "year": "In progress",
-    "mainImage": "/images/projects/garden-pavilion/garden-pavilion-1.jpg",
+    "mainImage": "/images/projects/garden-pavilion/garden-pavilion-2027-1.jpg",
     "gallery": [
+      "/images/projects/garden-pavilion/garden-pavilion-2027-1.jpg",
+      "/images/projects/garden-pavilion/garden-pavilion-2027-2.jpg",
+      "/images/projects/garden-pavilion/garden-pavilion-2027-3.jpg",
       "/images/projects/garden-pavilion/garden-pavilion-1.jpg",
       "/images/projects/garden-pavilion/garden-pavilion-2.jpg",
       "/images/projects/garden-pavilion/garden-pavilion-3.jpg",
@@ -636,8 +758,11 @@
     "location": "Accra, Ghana",
     "year": "In progress",
     "client": "Private Client",
-    "mainImage": "/images/projects/babs-apartment/BABS Apartment 1.jpeg",
+    "mainImage": "/images/projects/babs-apartment/babs-apartment-2027-1.jpg",
     "gallery": [
+      "/images/projects/babs-apartment/babs-apartment-2027-1.jpg",
+      "/images/projects/babs-apartment/babs-apartment-2027-2.jpg",
+      "/images/projects/babs-apartment/babs-apartment-2027-3.jpg",
       "/images/projects/babs-apartment/BABS Apartment 1.jpeg",
       "/images/projects/babs-apartment/BABS Apartment 2.jpeg",
       "/images/projects/babs-apartment/BABS Apartment 3.jpeg",
