@@ -262,7 +262,7 @@ const Home = () => {
                 <div className="container">
                     <div className="section-header">
                         <span className="section-subtitle">OUR PROCESS</span>
-                        <h2 className="heading-lg">Building Design & Construction — Step by Step</h2>
+                        <h2 className="heading-lg">Building Design & Construction - Step by Step</h2>
                         <p className="text-lead">A systematic approach ensuring quality and efficiency at every stage</p>
                     </div>
                     <div className="process-steps">
