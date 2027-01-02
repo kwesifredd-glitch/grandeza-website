@@ -2648,3 +2648,19 @@ a.contact-v2-card:hover { transform: translateY(-2px); border-color: rgba(226,10
 .process-section.glass-section::after {
   background: linear-gradient(rgba(19, 36, 66, 0.25), rgba(19, 36, 66, 0.5));
 }
+
+/* Process cards: step number sits above the title (no overlap), cards a touch
+   more solid so text stays readable over the photo, heading wraps evenly */
+.process-section .heading-lg { text-wrap: balance; }
+.process-section .process-step {
+  display: flex; flex-direction: column;
+  background: rgba(19, 36, 66, 0.42);
+}
+.process-section .process-step:hover { background: rgba(19, 36, 66, 0.55); }
+.process-section .process-number {
+  position: static;
+  font-size: 2.25rem; font-weight: 800; line-height: 1;
+  color: var(--primary-color);
+  margin-bottom: 18px;
+}
+.process-section .process-step h3 { margin: 0 0 12px; }
